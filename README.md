@@ -19,6 +19,7 @@ The home page is structured to highlight platform activity and product discovery
 Key sections include:
 
 • Featured products based on highest sales
+
 • Newly added products
 • Recently added products
 • Structured footer navigation
