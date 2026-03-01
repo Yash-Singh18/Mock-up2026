@@ -5,7 +5,7 @@
         "username": "Yash testing",
         "useremail": "yash1812ys@gmail.com",
         "userpassword": "armsory",
-        "credits points": 7375239,
+        "credits points": 7374989,
         "user addresses": [
             "Address 1"
         ],
@@ -31,13 +31,14 @@
         "socialsRewarded": [],
         "followers": [
             "ARM-1772253188205",
-            "ARM-1772229693894",
-            "ARM-1772263920138"
+            "ARM-1772263920138",
+            "ARM-1772229693894"
         ],
         "following": [
-            "ARM-1772253188205"
+            "ARM-1772253188205",
+            "ARM-1772229693894"
         ],
-        "dynamicDuo": null,
+        "dynamicDuo": "ARM-1772229693894",
         "dynamicDuoRequest": null,
         "badges": [],
         "popPoints": 10,
@@ -56,7 +57,7 @@
         "username": "Yash",
         "useremail": "singhyash1812ys@gmail.com",
         "userpassword": "armsory",
-        "credits points": 5510,
+        "credits points": 5260,
         "user addresses": [],
         "age": 19,
         "subscriptionType": "free-tier",
@@ -80,13 +81,14 @@
             "instagram"
         ],
         "followers": [
-            "ARM-1772341621696"
+            "ARM-1772341621696",
+            "ARM-1772219059202"
         ],
         "following": [
-            "ARM-1772219059202",
-            "ARM-1772341621696"
+            "ARM-1772341621696",
+            "ARM-1772219059202"
         ],
-        "dynamicDuo": null,
+        "dynamicDuo": "ARM-1772219059202",
         "dynamicDuoRequest": null,
         "badges": [],
         "popPoints": 570,
@@ -131,13 +133,13 @@
         "dynamicDuo": null,
         "dynamicDuoRequest": null,
         "badges": [],
-        "popPoints": 1105,
+        "popPoints": 10,
         "badgeCount": {
-            "spark": 1,
+            "spark": 2,
             "phantom": 0,
             "legend": 0,
             "warlord": 0,
-            "apex": 22
+            "apex": 0
         },
         "profilePic": ""
     },
@@ -370,7 +372,12 @@
             "ARM-1772229693894"
         ],
         "dynamicDuo": null,
-        "dynamicDuoRequest": null,
+        "dynamicDuoRequest": {
+            "to": "ARM-1772341621696",
+            "from": "ARM-1772229693894",
+            "status": "incoming",
+            "sentAt": "2026-03-01T06:54:06.090Z"
+        },
         "badges": [],
         "popPoints": 0,
         "badgeCount": {

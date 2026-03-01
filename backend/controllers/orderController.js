@@ -137,7 +137,7 @@ const placeOrder = (req, res) => {
         if (session.armsoryID === armsoryID) {
             writeJSON(sessionPath, users[userIndex]);
         }
-    } catch { writeJSON(sessionPath, users[userIndex]); }
+    } catch { /* session update failed — non-critical */ }
 
     return res.status(201).json({ message: "Order placed successfully!", order: newOrder, newCredits: users[userIndex]["credits points"] });
 };

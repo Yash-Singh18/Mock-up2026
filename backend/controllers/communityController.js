@@ -4,6 +4,7 @@ const path = require('path');
 const communitiesPath = path.join(__dirname, '../database/communities.json');
 const modRequestsPath = path.join(__dirname, '../database/mod_requests.json');
 const usersPath = path.join(__dirname, '../database/users.json');
+const sessionPath = path.join(__dirname, '../database/session.json');
 
 const readJSON = (filePath) => {
     try {
@@ -67,6 +68,13 @@ const joinCommunity = (req, res) => {
             users[userIdx].communities.push(productId);
             writeJSON(usersPath, users);
         }
+        // Update session only if this user is the active session
+        try {
+            const session = JSON.parse(fs.readFileSync(sessionPath, 'utf8') || '{}');
+            if (session.armsoryID === armsoryID) {
+                writeJSON(sessionPath, users[userIdx]);
+            }
+        } catch { }
     }
 
     return res.status(200).json({ message: 'Joined community successfully.', community: communities[idx] });
@@ -112,6 +120,14 @@ const joinGlobal = (req, res) => {
         users[userIdx].communities.push('global');
         writeJSON(usersPath, users);
     }
+
+    // Update session only if this user is the active session
+    try {
+        const session = JSON.parse(fs.readFileSync(sessionPath, 'utf8') || '{}');
+        if (session.armsoryID === armsoryID) {
+            writeJSON(sessionPath, users[userIdx]);
+        }
+    } catch { }
 
     return res.status(200).json({ message: 'Joined Global community!', community: communities[globalIdx] });
 };

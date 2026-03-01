@@ -78,5 +78,55 @@
         "message": "Yash started following you",
         "read": true,
         "timestamp": "2026-03-01T05:37:17.732Z"
+    },
+    {
+        "notificationId": "NOTIF-1772348039078-452",
+        "recipientArmsoryID": "ARM-1772341621696",
+        "type": "follow",
+        "fromArmsoryID": "ARM-1772229693894",
+        "fromUsername": "Yash",
+        "message": "Yash started following you",
+        "read": false,
+        "timestamp": "2026-03-01T06:53:59.078Z"
+    },
+    {
+        "notificationId": "NOTIF-1772348041191-480",
+        "recipientArmsoryID": "ARM-1772341621696",
+        "type": "follow",
+        "fromArmsoryID": "ARM-1772229693894",
+        "fromUsername": "Yash",
+        "message": "Yash started following you",
+        "read": false,
+        "timestamp": "2026-03-01T06:54:01.191Z"
+    },
+    {
+        "notificationId": "NOTIF-1772348043518-347",
+        "recipientArmsoryID": "ARM-1772341621696",
+        "type": "follow",
+        "fromArmsoryID": "ARM-1772229693894",
+        "fromUsername": "Yash",
+        "message": "Yash started following you",
+        "read": false,
+        "timestamp": "2026-03-01T06:54:03.518Z"
+    },
+    {
+        "notificationId": "NOTIF-1772348110451-680",
+        "recipientArmsoryID": "ARM-1772229693894",
+        "type": "follow",
+        "fromArmsoryID": "ARM-1772219059202",
+        "fromUsername": "Yash testing",
+        "message": "Yash testing started following you",
+        "read": false,
+        "timestamp": "2026-03-01T06:55:10.451Z"
+    },
+    {
+        "notificationId": "NOTIF-1772348136207-266",
+        "recipientArmsoryID": "ARM-1772219059202",
+        "type": "follow",
+        "fromArmsoryID": "ARM-1772229693894",
+        "fromUsername": "Yash",
+        "message": "Yash started following you",
+        "read": false,
+        "timestamp": "2026-03-01T06:55:36.207Z"
     }
 ]
