@@ -70,7 +70,7 @@ const Admin = () => {
 
     const handleLogin = (e) => {
         e.preventDefault();
-        if (username === 'Yash' && password === 'Yash@1812') {
+        if (username === 'Yash' && password === 'armsory') {
             setIsLoggedIn(true);
         } else {
             alert('Invalid Credentials!');
