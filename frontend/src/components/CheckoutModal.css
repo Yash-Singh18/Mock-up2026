@@ -1,0 +1,795 @@
+/* ============================================
+   CHECKOUT MODAL — VALORANT TACTICAL THEME
+   ============================================ */
+
+.checkout-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(6, 4, 4, 0.84);
+    backdrop-filter: blur(12px) saturate(1.2);
+    -webkit-backdrop-filter: blur(12px) saturate(1.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+/* Ambient glow behind modal */
+.checkout-modal-overlay::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse at 60% 40%, rgba(255, 70, 85, 0.1) 0%, transparent 55%),
+        radial-gradient(ellipse at 25% 65%, rgba(252, 232, 118, 0.05) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+/* ── Modal Box ── */
+.checkout-modal-content {
+    background: rgba(14, 10, 10, 0.94);
+    backdrop-filter: blur(24px) saturate(1.3);
+    -webkit-backdrop-filter: blur(24px) saturate(1.3);
+    border: 1px solid rgba(255, 70, 85, 0.28);
+    border-top: 2px solid var(--accent-red);
+    border-radius: 0;
+    padding: 40px;
+    width: 90%;
+    max-width: 620px;
+    position: relative;
+    clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 20px 100%, 0 calc(100% - 20px));
+    box-shadow:
+        var(--glow-red),
+        0 0 80px rgba(252, 232, 118, 0.06),
+        0 30px 70px rgba(0, 0, 0, 0.7),
+        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+/* Top-left red bracket */
+.checkout-modal-content::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 48px;
+    height: 2px;
+    background: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+    z-index: 2;
+}
+
+/* Gold bottom-right bracket horizontal */
+.checkout-modal-content::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 20px;
+    width: 48px;
+    height: 2px;
+    background: var(--accent-gold);
+    box-shadow: var(--glow-gold-sm);
+    z-index: 2;
+}
+
+/* Gold bottom-right bracket vertical — add div.checkout-corner inside modal */
+.checkout-corner {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 2px;
+    height: 48px;
+    background: var(--accent-gold);
+    box-shadow: var(--glow-gold-sm);
+    z-index: 2;
+}
+
+/* Custom scrollbar inside modal */
+.checkout-modal-content::-webkit-scrollbar {
+    width: 4px;
+}
+
+.checkout-modal-content::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.checkout-modal-content::-webkit-scrollbar-thumb {
+    background: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+}
+
+/* ── Close Button ── */
+.close-checkout {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    background: transparent;
+    border: 1px solid rgba(255, 70, 85, 0.28);
+    color: var(--text-muted);
+    border-radius: 2px;
+    cursor: pointer;
+    clip-path: polygon(3px 0%, 100% 0%, calc(100% - 3px) 100%, 0% 100%);
+    transition: all 0.22s ease;
+    z-index: 10;
+}
+
+.close-checkout:hover {
+    background: var(--accent-red);
+    color: var(--text-primary);
+    border-color: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+    transform: none;
+}
+
+/* ── Step Heading ── */
+.checkout-step h3 {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--text-primary);
+    text-shadow: 0 0 20px rgba(255, 70, 85, 0.3);
+    margin: 0 0 1.6rem;
+    padding-bottom: 0.7rem;
+    position: relative;
+}
+
+.checkout-step h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 32%;
+    height: 1px;
+    background: var(--accent-gold);
+    box-shadow: var(--glow-gold-sm);
+}
+
+/* ── Error Banner ── */
+.checkout-error {
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    background: rgba(255, 70, 85, 0.07);
+    border: 1px solid rgba(255, 70, 85, 0.28);
+    border-left: 3px solid var(--accent-red);
+    color: var(--accent-red);
+    padding: 10px 14px;
+    margin-bottom: 20px;
+    clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
+}
+
+/* ══════════════════════════════════════
+   ADDRESS STEP
+══════════════════════════════════════ */
+.address-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.address-card {
+    background: rgba(10, 7, 7, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 16px 18px;
+    border-radius: 2px;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+    position: relative;
+    transition: all 0.22s ease;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.address-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 20px;
+    height: 2px;
+    background: rgba(255, 70, 85, 0.3);
+    transition: width 0.22s ease, background 0.22s ease;
+}
+
+.address-card:hover {
+    background: rgba(255, 70, 85, 0.05);
+    border-color: rgba(255, 70, 85, 0.25);
+    color: var(--text-primary);
+}
+
+.address-card:hover::before {
+    width: 36px;
+}
+
+.address-card.selected {
+    border-color: rgba(255, 70, 85, 0.45);
+    background: rgba(255, 70, 85, 0.07);
+    color: var(--text-primary);
+    box-shadow: var(--glow-red-sm), 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.address-card.selected::before {
+    width: 36px;
+    background: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+}
+
+/* ── New Address Button ── */
+.new-addr-btn {
+    width: 100%;
+    padding: 14px;
+    background: transparent;
+    border: 1px dashed rgba(255, 70, 85, 0.35);
+    color: var(--accent-red);
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: all 0.22s ease;
+    clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+}
+
+.new-addr-btn:hover {
+    background: rgba(255, 70, 85, 0.08);
+    border-color: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+}
+
+/* ── Add Address Form ── */
+.add-address-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.add-address-form input,
+.add-address-form textarea {
+    width: 100%;
+    padding: 13px 20px;
+    font-family: var(--font-body);
+    font-size: 0.92rem;
+    background: rgba(10, 7, 7, 0.88);
+    border: 1px solid rgba(255, 70, 85, 0.22);
+    border-radius: 2px;
+    color: var(--text-primary);
+    clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+    outline: none;
+    box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 70, 85, 0.05);
+    transition: border-color 0.22s, box-shadow 0.22s;
+    box-sizing: border-box;
+}
+
+.add-address-form input::placeholder,
+.add-address-form textarea::placeholder {
+    color: var(--text-muted);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.add-address-form input:focus,
+.add-address-form textarea:focus {
+    border-color: var(--accent-red);
+    box-shadow:
+        0 0 0 2px rgba(255, 70, 85, 0.16),
+        var(--glow-red-sm),
+        inset 0 0 12px rgba(255, 70, 85, 0.06);
+}
+
+.add-address-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* ── Address Actions ── */
+.addr-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.save-addr-btn,
+.cancel-addr-btn {
+    flex: 1;
+    padding: 11px;
+    border: none;
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 2px;
+    position: relative;
+    overflow: hidden;
+    clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
+    transition: all 0.22s ease;
+}
+
+.save-addr-btn {
+    background: var(--accent-red);
+    color: var(--text-primary);
+    box-shadow: var(--glow-red);
+}
+
+.save-addr-btn:hover {
+    background: var(--accent-red-hover);
+    box-shadow: var(--glow-red), 0 8px 20px rgba(255, 70, 85, 0.4);
+    transform: translateY(-1px);
+}
+
+.cancel-addr-btn {
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--text-secondary);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.cancel-addr-btn:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--text-primary);
+}
+
+/* ══════════════════════════════════════
+   SCHEDULE STEP
+══════════════════════════════════════ */
+.date-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.date-card {
+    background: rgba(10, 7, 7, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 18px 16px;
+    border-radius: 2px;
+    cursor: pointer;
+    text-align: center;
+    clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+    transition: all 0.22s ease;
+    position: relative;
+}
+
+.date-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 18px;
+    height: 2px;
+    background: rgba(255, 70, 85, 0.3);
+    transition: all 0.22s ease;
+}
+
+.date-card:hover {
+    border-color: rgba(255, 70, 85, 0.28);
+    background: rgba(255, 70, 85, 0.05);
+}
+
+.date-card:hover::before {
+    width: 32px;
+    background: var(--accent-red);
+}
+
+.date-card.selected {
+    border-color: rgba(255, 70, 85, 0.5);
+    background: rgba(255, 70, 85, 0.08);
+    box-shadow: var(--glow-red-sm), 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.date-card.selected::before {
+    width: 32px;
+    background: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+}
+
+.date-main {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--text-primary);
+    margin-bottom: 5px;
+}
+
+.date-sub {
+    font-family: var(--font-body);
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+}
+
+.festival-tag {
+    margin-top: 10px;
+    font-family: var(--font-display);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    background: rgba(252, 232, 118, 0.1);
+    color: var(--accent-gold);
+    text-shadow: var(--glow-gold-sm);
+    padding: 3px 10px;
+    border: 1px solid rgba(252, 232, 118, 0.25);
+    display: inline-block;
+    clip-path: polygon(4px 0%, 100% 0%, calc(100% - 4px) 100%, 0% 100%);
+}
+
+/* ── Time Slots ── */
+.slot-options {
+    display: flex;
+    gap: 12px;
+}
+
+.slot-btn {
+    flex: 1;
+    padding: 14px;
+    background: rgba(10, 7, 7, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: var(--text-secondary);
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 2px;
+    clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
+    transition: all 0.22s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.slot-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--accent-red);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.22s ease;
+    z-index: -1;
+}
+
+.slot-btn:hover {
+    color: var(--text-primary);
+    border-color: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+}
+
+.slot-btn:hover::before {
+    transform: scaleX(1);
+}
+
+.slot-btn.selected {
+    background: rgba(255, 70, 85, 0.12);
+    border-color: var(--accent-red);
+    color: var(--text-primary);
+    box-shadow: var(--glow-red-sm);
+}
+
+/* ══════════════════════════════════════
+   NAVIGATION BUTTONS
+══════════════════════════════════════ */
+.checkout-nav {
+    margin-top: 32px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.checkout-nav.split {
+    justify-content: space-between;
+}
+
+/* Shared base */
+.next-step-btn,
+.confirm-order-btn,
+.prev-step-btn {
+    padding: 12px 26px;
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
+    transition: background-color 0.22s, transform 0.15s, box-shadow 0.22s;
+}
+
+/* Shimmer sweep on primary buttons */
+.next-step-btn::after,
+.confirm-order-btn::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 55%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+    pointer-events: none;
+}
+
+.next-step-btn,
+.confirm-order-btn {
+    background: var(--accent-red);
+    color: var(--text-primary);
+    box-shadow: var(--glow-red);
+}
+
+.next-step-btn:hover,
+.confirm-order-btn:hover {
+    background: var(--accent-red-hover);
+    transform: translateY(-2px);
+    box-shadow: var(--glow-red), 0 10px 24px rgba(255, 70, 85, 0.4);
+}
+
+.next-step-btn:hover::after,
+.confirm-order-btn:hover::after {
+    left: 160%;
+}
+
+.confirm-order-btn:disabled {
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--text-muted);
+    box-shadow: none;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.prev-step-btn {
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--text-secondary);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.prev-step-btn:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--text-primary);
+    transform: translateY(-1px);
+}
+
+/* Light Mode Overrides */
+
+[data-theme="light"] .checkout-modal-overlay {
+    background: rgba(255, 255, 255, 0.84);
+}
+
+[data-theme="light"] .checkout-modal-content {
+    background: rgba(255, 255, 255, 0.96);
+    border-color: rgba(0, 0, 0, 0.15);
+    box-shadow:
+        var(--glow-red),
+        0 15px 35px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+[data-theme="light"] .close-checkout {
+    color: var(--text-muted);
+    border-color: rgba(0, 0, 0, 0.15);
+}
+
+[data-theme="light"] .close-checkout:hover {
+    color: var(--text-primary);
+    border-color: var(--accent-red);
+    background: rgba(255, 70, 85, 0.05);
+}
+
+[data-theme="light"] .checkout-step h3 {
+    text-shadow: none;
+    color: var(--text-primary);
+}
+
+[data-theme="light"] .checkout-error {
+    background: rgba(255, 70, 85, 0.1);
+    border-color: rgba(255, 70, 85, 0.3);
+}
+
+[data-theme="light"] .address-card {
+    background: rgba(0, 0, 0, 0.03);
+    border-color: rgba(0, 0, 0, 0.08);
+    color: var(--text-secondary);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="light"] .address-card:hover {
+    background: rgba(0, 0, 0, 0.06);
+    color: var(--text-primary);
+}
+
+[data-theme="light"] .address-card.selected {
+    background: rgba(255, 70, 85, 0.1);
+    border-color: var(--accent-red);
+    color: var(--text-primary);
+    box-shadow: 0 4px 12px rgba(255, 70, 85, 0.15);
+}
+
+[data-theme="light"] .new-addr-btn {
+    border-color: rgba(255, 70, 85, 0.4);
+}
+
+[data-theme="light"] .new-addr-btn:hover {
+    background: rgba(255, 70, 85, 0.05);
+}
+
+[data-theme="light"] .add-address-form input,
+[data-theme="light"] .add-address-form textarea {
+    background: rgba(255, 255, 255, 0.88);
+    border-color: rgba(0, 0, 0, 0.15);
+    color: var(--text-primary);
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+[data-theme="light"] .add-address-form input:focus,
+[data-theme="light"] .add-address-form textarea:focus {
+    background: #fff;
+    border-color: var(--accent-red);
+    box-shadow: 0 0 0 2px rgba(255, 70, 85, 0.15);
+}
+
+[data-theme="light"] .cancel-addr-btn {
+    background: rgba(0, 0, 0, 0.05);
+    color: var(--text-secondary);
+    border-color: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="light"] .cancel-addr-btn:hover {
+    background: rgba(0, 0, 0, 0.08);
+    color: var(--text-primary);
+}
+
+[data-theme="light"] .date-card {
+    background: rgba(0, 0, 0, 0.03);
+    border-color: rgba(0, 0, 0, 0.08);
+}
+
+[data-theme="light"] .date-card:hover {
+    background: rgba(0, 0, 0, 0.06);
+}
+
+[data-theme="light"] .date-card.selected {
+    background: rgba(255, 70, 85, 0.1);
+    border-color: var(--accent-red);
+    box-shadow: 0 4px 12px rgba(255, 70, 85, 0.15);
+}
+
+[data-theme="light"] .slot-btn {
+    background: rgba(0, 0, 0, 0.03);
+    border-color: rgba(0, 0, 0, 0.08);
+    color: var(--text-secondary);
+}
+
+[data-theme="light"] .slot-btn:hover {
+    color: var(--text-primary);
+    border-color: var(--accent-red);
+}
+
+[data-theme="light"] .slot-btn.selected {
+    background: rgba(255, 70, 85, 0.1);
+    border-color: var(--accent-red);
+    color: var(--text-primary);
+}
+
+[data-theme="light"] .prev-step-btn {
+    background: rgba(0, 0, 0, 0.05);
+    color: var(--text-secondary);
+    border-color: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="light"] .prev-step-btn:hover {
+    background: rgba(0, 0, 0, 0.08);
+    color: var(--text-primary);
+}
+
+[data-theme="light"] .festival-tag {
+    background: rgba(220, 160, 20, 0.1);
+    border-color: rgba(220, 160, 20, 0.3);
+    color: #bfa020;
+    text-shadow: none;
+}
+
+[data-theme="light"] .checkout-modal-content .glitch {
+    color: var(--text-primary);
+    text-shadow: none;
+}
+
+/* ── Responsive: Tablet ── */
+@media (max-width: 768px) {
+    .checkout-modal-content {
+        width: 95%;
+        padding: 28px 20px;
+        clip-path: none;
+        border-radius: 8px;
+        max-height: 85vh;
+    }
+
+    .checkout-step h3 {
+        font-size: 1rem;
+    }
+
+    .date-options {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .slot-options {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .checkout-nav {
+        flex-direction: column-reverse;
+        gap: 8px;
+    }
+
+    .checkout-nav.split {
+        flex-direction: column-reverse;
+    }
+
+    .next-step-btn,
+    .confirm-order-btn,
+    .prev-step-btn {
+        width: 100%;
+        text-align: center;
+        padding: 14px;
+    }
+
+    .addr-actions {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .checkout-modal-content {
+        width: 100%;
+        max-height: 100vh;
+        border-radius: 0;
+        padding: 20px 14px;
+    }
+
+    .checkout-step h3 {
+        font-size: 0.9rem;
+        letter-spacing: 0.08em;
+    }
+
+    .add-address-form input,
+    .add-address-form textarea {
+        clip-path: none;
+        border-radius: 6px;
+        padding: 11px 14px;
+        font-size: 0.88rem;
+    }
+
+    .address-card {
+        clip-path: none;
+        border-radius: 8px;
+        padding: 12px 14px;
+    }
+}

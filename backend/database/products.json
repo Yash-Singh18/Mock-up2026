@@ -1,0 +1,600 @@
+[
+    {
+        "id": "g-010",
+        "productImages": [
+            "https://imgs.search.brave.com/8-w--1UhNtnEM2CW2f2zcxQejwExb6lTJf_4r8_hhN8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvZmVhdHVy/ZWQvdmFsb3JhbnQt/MzA1a2VzY3h3NWRw/dXA3eS5qcGc"
+        ],
+        "productName": "Valorant",
+        "productType": "Game",
+        "price": 2000,
+        "discountPercentage": 60,
+        "displayPrice": 800,
+        "stock": "Infinite",
+        "deliveryIn": "Instant",
+        "description": "Valorant is a free-to-play tactical first-person shooter developed by Riot Games that combines precise, low time-to-kill gunplay with unique character abilities, creating a strategic 5v5 competitive experience where one team attacks by planting the Spike and the other defends and attempts to defuse it. Each playable character, known as an Agent, has distinct abilities such as smokes, flashes, healing, or reconnaissance tools that add layers of teamwork and strategy beyond pure aim, while an in-game economy system requires players to manage money for weapons and utilities across rounds. With structured maps, tight mechanics, and a globally recognized esports circuit (VCT), Valorant has become one of the leading competitive shooters in the esports scene.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 15,
+        "reviews": [],
+        "rating": 0,
+        "sales": 2,
+        "createdOn": "2026-02-28T08:19:31.914Z",
+        "additionalDetails": {
+            "developer": "Riot",
+            "publisher": "Riot",
+            "genre": [
+                "Shooter"
+            ],
+            "platform": "PS5",
+            "hardcopyAvailable": true,
+            "communityId": 332431,
+            "hardcopyDetails": {
+                "price": 3000,
+                "discountPercentage": 60,
+                "deliveryIn": "2-3 Days",
+                "stock": 10000000000
+            }
+        }
+    },
+    {
+        "id": "g-009",
+        "productImages": [
+            "https://imgs.search.brave.com/COByHS_Ws-ZpxlV5pu4EsFCiVp3pl9gisUznrmTkqkc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy90/aHVtYi9kL2Q2L0dy/YW5kX1RoZWZ0X0F1/dG9fVklfbG9nb18l/Mjh3aXRoX2dyYWRp/ZW50JTI5LnN2Zy8y/NTBweC1HcmFuZF9U/aGVmdF9BdXRvX1ZJ/X2xvZ29fJTI4d2l0/aF9ncmFkaWVudCUy/OS5zdmcucG5n"
+        ],
+        "productName": "GTA VI",
+        "productType": "Game",
+        "price": 5000,
+        "discountPercentage": 10,
+        "displayPrice": 4500,
+        "stock": "Infinite",
+        "deliveryIn": "Instant",
+        "description": "GTA VI takes players back to Vice City, Rockstar’s version of Miami. The game is set in the modern-day state of Leonida (a fictional take on Florida), featuring beaches, swamps, highways, small towns, and dense urban areas. The world is expected to be Rockstar’s largest and most detailed map yet.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 18,
+        "reviews": [],
+        "rating": 0,
+        "sales": 10,
+        "createdOn": "2026-02-28T07:39:46.993Z",
+        "additionalDetails": {
+            "developer": "Anirudh",
+            "publisher": "Vineet",
+            "genre": [
+                "Adventure",
+                "Action-Adventure",
+                "Shooter",
+                "Role-Playing Game (RPG)",
+                "Simulation"
+            ],
+            "platform": "PS5",
+            "hardcopyAvailable": true,
+            "communityId": 860989,
+            "hardcopyDetails": {
+                "price": 6000,
+                "discountPercentage": 10,
+                "deliveryIn": "5 Days",
+                "stock": 999999994
+            }
+        }
+    },
+    {
+        "id": "g-008",
+        "productImages": [
+            "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/95cc4845-3bd2-4603-8780-de44e21af018/dgei3y0-c6921733-9f4e-4cef-886e-ecd83994bcb0.png/v1/fill/w_800,h_999/gta_iv_definitive_edition_ps5_cover_fanmade_by_bautisworld_dgei3y0-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTU5OCIsInBhdGgiOiJcL2ZcLzk1Y2M0ODQ1LTNiZDItNDYwMy04NzgwLWRlNDRlMjFhZjAxOFwvZGdlaTN5MC1jNjkyMTczMy05ZjRlLTRjZWYtODg2ZS1lY2Q4Mzk5NGJjYjAucG5nIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.oAN_jPTx9dg7VoyiX3gBYad6F6ceq2dA2wrOBY1Hwv4",
+            "https://th.bing.com/th/id/OIP.FWees1XCT7B7tn7CJLjRvwHaHf?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
+        ],
+        "productName": "GTA IV ",
+        "productType": "Game",
+        "price": 1499,
+        "discountPercentage": 25,
+        "displayPrice": 1124,
+        "stock": "Infinite",
+        "deliveryIn": "Instant",
+        "description": "Follow Niko Bellic’s journey through Liberty City in this gritty open-world crime epic. Featuring realistic physics, cinematic storytelling, and a richly detailed urban environment, GTA IV delivers an immersive narrative-driven experience.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 18,
+        "reviews": [],
+        "rating": 0,
+        "sales": 0,
+        "createdOn": "2026-02-28T05:48:26.533Z",
+        "additionalDetails": {
+            "developer": "Rockstar North",
+            "publisher": "Rockstar Games",
+            "genre": [
+                "Adventure",
+                "Action-Adventure",
+                "Shooter",
+                "Role-Playing Game (RPG)",
+                "Simulation",
+                "Strategy",
+                "Puzzle"
+            ],
+            "platform": "PS5 & PS4",
+            "hardcopyAvailable": true,
+            "communityId": 350689,
+            "hardcopyDetails": {
+                "price": 1499,
+                "discountPercentage": 25,
+                "deliveryIn": "2-3 Days",
+                "stock": 5000000000000
+            }
+        }
+    },
+    {
+        "id": "g-007",
+        "productImages": [
+            "https://kceedevices.com/wp-content/uploads/2023/02/ps5-game-gta-5-p.jpg",
+            "https://img.drz.lazcdn.com/g/kf/S3bcd20be071e4b7786101b4c5a6ba3c2V.jpg_720x720q80.jpg"
+        ],
+        "productName": "GTA V",
+        "productType": "Game",
+        "price": 2499,
+        "discountPercentage": 20,
+        "displayPrice": 1999,
+        "stock": "Infinite",
+        "deliveryIn": "Instant",
+        "description": "Experience the sprawling open world of Los Santos in Grand Theft Auto V. Switch between three protagonists in a cinematic crime story, explore a massive sandbox environment, and dive into GTA Online for multiplayer chaos and missions.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 18,
+        "reviews": [],
+        "rating": 0,
+        "sales": 0,
+        "createdOn": "2026-02-28T05:46:09.036Z",
+        "additionalDetails": {
+            "developer": "Rockstar North",
+            "publisher": "Rockstar Games",
+            "genre": [
+                "Adventure",
+                "Action-Adventure",
+                "Shooter",
+                "Role-Playing Game (RPG)",
+                "Simulation"
+            ],
+            "platform": "PS5 & PS4",
+            "hardcopyAvailable": true,
+            "communityId": 549242,
+            "hardcopyDetails": {
+                "price": 2499,
+                "discountPercentage": 20,
+                "deliveryIn": "2-3 Days",
+                "stock": 5000000000000
+            }
+        }
+    },
+    {
+        "id": "g-006",
+        "productImages": [
+            "https://down-my.img.susercontent.com/file/0b2f43f4b56c3b9a0252f4944c248ffe"
+        ],
+        "productName": "Spider-Man: Miles Morales",
+        "productType": "Game",
+        "price": 3999,
+        "discountPercentage": 10,
+        "displayPrice": 3599,
+        "stock": "Infinite",
+        "deliveryIn": "Instant",
+        "description": "Step into the role of Miles Morales as he masters new bio-electric Venom powers and becomes his own Spider-Man. Featuring fast-paced combat, a snowy New York City setting, and a cinematic superhero story packed with emotional depth.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 16,
+        "reviews": [],
+        "rating": 0,
+        "sales": 0,
+        "createdOn": "2026-02-28T05:42:28.609Z",
+        "additionalDetails": {
+            "developer": "Insomniac Games",
+            "publisher": "Sony",
+            "genre": [
+                "Adventure",
+                "Action-Adventure",
+                "Role-Playing Game (RPG)"
+            ],
+            "platform": "PS5 & PS4",
+            "hardcopyAvailable": false,
+            "communityId": 307825
+        }
+    },
+    {
+        "id": "g-005",
+        "productImages": [
+            "https://m.media-amazon.com/images/I/71QCDEEwSgL._AC_SL1500_.jpg"
+        ],
+        "productName": "Bloodborne",
+        "productType": "Game",
+        "price": 1999,
+        "discountPercentage": 20,
+        "displayPrice": 1599,
+        "stock": "Infinite",
+        "deliveryIn": "Instant",
+        "description": "Enter the gothic city of Yharnam in this fast-paced action RPG from FromSoftware. Featuring brutal combat, haunting atmosphere, and deep lore, Bloodborne challenges players with intense boss fights and rewarding exploration.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 18,
+        "reviews": [],
+        "rating": 0,
+        "sales": 0,
+        "createdOn": "2026-02-28T05:38:11.252Z",
+        "additionalDetails": {
+            "developer": "FromSoftware",
+            "publisher": "Sony",
+            "genre": [
+                "Adventure",
+                "Action-Adventure",
+                "Simulation",
+                "Fighting",
+                "Survival",
+                "Open World"
+            ],
+            "platform": "PS4",
+            "hardcopyAvailable": false,
+            "communityId": 447360
+        }
+    },
+    {
+        "id": "g-004",
+        "productImages": [
+            "https://tse1.mm.bing.net/th/id/OIP.nq9O9Jokn73xhxWUApafCgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"
+        ],
+        "productName": "God of War Ragnarök",
+        "productType": "Game",
+        "price": 4999,
+        "discountPercentage": 12,
+        "displayPrice": 4399,
+        "stock": "Infinite",
+        "deliveryIn": "Instant",
+        "description": "Kratos and Atreus embark on a mythic journey across the Nine Realms. Experience cinematic storytelling, brutal combat, and breathtaking visuals optimized for PS5.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 18,
+        "reviews": [],
+        "rating": 0,
+        "sales": 0,
+        "createdOn": "2026-02-28T05:31:49.171Z",
+        "additionalDetails": {
+            "developer": "Santa Monica Studio",
+            "publisher": "Sony",
+            "genre": [
+                "Adventure",
+                "Strategy",
+                "Action-Adventure",
+                "Role-Playing Game (RPG)"
+            ],
+            "platform": "PS5",
+            "hardcopyAvailable": false,
+            "communityId": 946597
+        }
+    },
+    {
+        "id": "g-003",
+        "productImages": [
+            "https://cdn.k4g.com/files/media/cache/cover_270/cover/3c0134778e0cf70c77a97c92ed3e2cfb.jpeg"
+        ],
+        "productName": "God Of War",
+        "productType": "Game",
+        "price": 1999,
+        "discountPercentage": 20,
+        "displayPrice": 1599,
+        "stock": "Infinite",
+        "deliveryIn": "Instant",
+        "description": "A bold new reinvention of the God of War franchise set in Norse mythology. Follow Kratos and Atreus in a deeply emotional father-son journey.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 16,
+        "reviews": [],
+        "rating": 0,
+        "sales": 0,
+        "createdOn": "2026-02-28T05:24:14.158Z",
+        "additionalDetails": {
+            "developer": "Santa Monica Studio",
+            "publisher": "Sony",
+            "genre": [
+                "Action-Adventure",
+                "Adventure",
+                "Fighting",
+                "Strategy",
+                "Stealth"
+            ],
+            "platform": "PS5 & PS4",
+            "hardcopyAvailable": false,
+            "communityId": 879325
+        }
+    },
+    {
+        "id": "g-002",
+        "productImages": [
+            "https://i.etsystatic.com/22125746/r/il/554d11/4478755623/il_1080xN.4478755623_eb5x.jpg"
+        ],
+        "productName": "Elden Ring",
+        "productType": "Game",
+        "price": 4599,
+        "discountPercentage": 15,
+        "displayPrice": 3909,
+        "stock": "Infinite",
+        "deliveryIn": "Instant",
+        "description": "An expansive dark fantasy action RPG created by FromSoftware. Explore vast open lands, defeat powerful bosses, and shape your destiny in the Lands Between.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 16,
+        "reviews": [],
+        "rating": 0,
+        "sales": 0,
+        "createdOn": "2026-02-28T05:22:29.276Z",
+        "additionalDetails": {
+            "developer": "FromSoftware",
+            "publisher": "Bandai",
+            "genre": [
+                "Action-Adventure",
+                "Fighting",
+                "Puzzle",
+                "Stealth"
+            ],
+            "platform": "PS5",
+            "hardcopyAvailable": false,
+            "communityId": 537521
+        }
+    },
+    {
+        "id": "g-001",
+        "productImages": [
+            "https://i.ytimg.com/vi/mVBHmRphBOk/maxresdefault.jpg"
+        ],
+        "productName": "Marvel’s Spider-Man 2",
+        "productType": "Game",
+        "price": 4999,
+        "discountPercentage": 10,
+        "displayPrice": 4499,
+        "stock": "Infinite",
+        "deliveryIn": "Instant",
+        "description": "Swing through New York as Peter Parker and Miles Morales in an action-packed superhero adventure. Featuring fast-paced combat, open-world exploration, and a cinematic story built exclusively for PS5.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 18,
+        "reviews": [],
+        "rating": 0,
+        "sales": 0,
+        "createdOn": "2026-02-28T05:21:20.994Z",
+        "additionalDetails": {
+            "developer": "Insomniac Games",
+            "publisher": "Sony",
+            "genre": [
+                "Adventure",
+                "Action-Adventure",
+                "Role-Playing Game (RPG)"
+            ],
+            "platform": "PS5",
+            "hardcopyAvailable": true,
+            "communityId": 469044,
+            "hardcopyDetails": {
+                "price": 4999,
+                "discountPercentage": 10,
+                "deliveryIn": "2-3 Days",
+                "stock": 50000000000
+            }
+        }
+    },
+    {
+        "id": "c-004",
+        "productImages": [
+            "https://imgs.search.brave.com/xEggJZkTimnujm6GjgBh9oJlPTxCjubdexqM_7u-f6M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9ydWtt/aW5pbTIuZmxpeGNh/cnQuY29tL2ltYWdl/LzQxNi80MTYva2ps/cmIwdzAtMC9qb3lz/dGljay9yL2svdS9v/cmlnaW5hbC1xdWFs/aXR5LWR1YWxzaG9j/azItd2lyZWQtY29u/dHJvbGxlci1mb3It/cGxheXN0YXRpb24t/Mi1vcmlnaW5hbC1p/bWFmejU1Z2RlY2V6/NmF2LmpwZWc_cT03/MCZjcm9wPWZhbHNl"
+        ],
+        "productName": "PS2 Controller",
+        "productType": "Controller",
+        "price": 1990,
+        "discountPercentage": 15,
+        "displayPrice": 1691,
+        "stock": 500000000000000,
+        "deliveryIn": "1-2 Business Days",
+        "description": "The DualShock 2 controller delivers classic PlayStation precision with dual analog sticks and vibration feedback. Its pressure-sensitive buttons offer enhanced control for compatible PS2 titles.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 13,
+        "reviews": [],
+        "rating": 0,
+        "sales": 0,
+        "createdOn": "2026-02-28T05:14:24.346Z",
+        "additionalDetails": {
+            "specifications": "Dual Analog Sticks, Pressure-Sensitive Buttons, Wired Connectivity, Dual Vibration Motors",
+            "colors": [
+                "Black"
+            ]
+        }
+    },
+    {
+        "id": "c-003",
+        "productImages": [
+            "https://imgs.search.brave.com/5RQtM5V0X-vWX5tyiNCZyaW1cLgN4WoF9HTdNRrkOBY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9iYXh0/cm9zLmNvLnVrL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE4LzA1/L0RTQ18wMTY5LXJl/bW92ZWJnLXByZXZp/ZXctNDAweDI4Ni5w/bmc"
+        ],
+        "productName": "PS3 Controller ",
+        "productType": "Controller",
+        "price": 3490,
+        "discountPercentage": 15,
+        "displayPrice": 2966,
+        "stock": 500000000000000,
+        "deliveryIn": "1-2 Business Days",
+        "description": "The DualShock 3 controller for PS3 features pressure-sensitive buttons and motion sensing technology. With wireless connectivity and vibration feedback, it provides responsive and immersive gameplay.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 15,
+        "reviews": [],
+        "rating": 0,
+        "sales": 0,
+        "createdOn": "2026-02-28T05:12:00.849Z",
+        "additionalDetails": {
+            "specifications": "Sixaxis Motion Control, Pressure-Sensitive Buttons, Bluetooth Wireless, Vibration Feedback",
+            "colors": [
+                "Black"
+            ]
+        }
+    },
+    {
+        "id": "c-002",
+        "productImages": [
+            "https://imgs.search.brave.com/UEN3lw6C0OZzk2fd_ek6NRC_vwLs5k6j-UL_vZ1fajA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/bW9zLmNtcy5mdXR1/cmVjZG4ubmV0L2V0/TmtBdGJwNVhpd1d0/VEt5ajRDSFUuanBn"
+        ],
+        "productName": "PS4 Controller ",
+        "productType": "Controller",
+        "price": 4490,
+        "discountPercentage": 12,
+        "displayPrice": 3951,
+        "stock": 500000000000000,
+        "deliveryIn": "1-2 Business Days",
+        "description": "The DualShock 4 controller offers precise controls, a clickable touchpad, motion sensors, and a built-in speaker. Designed for comfort and accuracy, it enhances competitive and casual gaming experiences.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 16,
+        "reviews": [],
+        "rating": 0,
+        "sales": 0,
+        "createdOn": "2026-02-28T05:07:03.482Z",
+        "additionalDetails": {
+            "specifications": "Touchpad, Motion Sensors, Bluetooth Connectivity, Built-in Speaker",
+            "colors": [
+                "Jet Black",
+                "Glacier White",
+                "Blue"
+            ]
+        }
+    },
+    {
+        "id": "c-001",
+        "productImages": [
+            "https://imgs.search.brave.com/9lLOX1hLAK_LXHAF3dy4u1yorc9InX0GgovVHTQulHk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9ydWtt/aW5pbTIuZmxpeGNh/cnQuY29tL2ltYWdl/LzMxMi8zMTIveGlm/MHEvZ2FtZXBhZC94/L3cvai8tb3JpZ2lu/YWwtaW1haGc0czhy/aG5rdGprZi5qcGVn/P3E9NzAmY3JvcD1m/YWxzZQ"
+        ],
+        "productName": "PS5 Controller",
+        "productType": "Controller",
+        "price": 5990,
+        "discountPercentage": 10,
+        "displayPrice": 5391,
+        "stock": 49999999999994,
+        "deliveryIn": "1-2 Business Days",
+        "description": "The DualSense Wireless Controller for PS5 features advanced haptic feedback and adaptive triggers that simulate real in-game actions. With a built-in microphone, motion sensor, and ergonomic design, it delivers immersive next-generation gameplay.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 15,
+        "reviews": [],
+        "rating": 0,
+        "sales": 6,
+        "createdOn": "2026-02-28T05:04:22.559Z",
+        "additionalDetails": {
+            "specifications": "Feedback, Adaptive Triggers, USB-C Charging, Built-in Microphone",
+            "colors": [
+                "White",
+                "Midnight Black",
+                "Cosmic Red"
+            ]
+        }
+    },
+    {
+        "id": "004",
+        "productImages": [
+            "https://imgs.search.brave.com/PlQmyQ8griXxRVlHQWkOObK6B7QxnIqRxtD378wSuwc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/Z2lhbnRib21iLmNv/bS9hL3VwbG9hZHMv/c2NhbGVfc3VwZXIv/MC85NTk1LzQzODg2/OC1wczJfZnVsbF9s/YXJnZS5qcGc"
+        ],
+        "productName": "Playstation 2",
+        "productType": "Console",
+        "price": 14990,
+        "discountPercentage": 25,
+        "displayPrice": 11242,
+        "stock": 500000000000000,
+        "deliveryIn": "3-5 Business Days",
+        "description": "The PlayStation 2 is the best-selling console of all time, known for its massive game library and DVD playback support. It also supports backward compatibility with PlayStation 1 titles.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 12,
+        "reviews": [],
+        "rating": 0,
+        "sales": 0,
+        "createdOn": "2026-02-28T05:01:14.238Z",
+        "additionalDetails": {
+            "specifications": "Emotion Engine 294MHz, Graphics Synthesizer 147MHz, 32MB RDRAM",
+            "colors": [
+                "Black"
+            ]
+        }
+    },
+    {
+        "id": "003",
+        "productImages": [
+            "https://imgs.search.brave.com/imyjG_KL0GhGON1mVfKFwJvfKwm2Ebvf24dXNIJ4J_k/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NDFuN1RacFF1dkwu/anBn"
+        ],
+        "productName": "Playstation 3",
+        "productType": "Console",
+        "price": 19990,
+        "discountPercentage": 20,
+        "displayPrice": 15992,
+        "stock": 500000000000000,
+        "deliveryIn": "3-5 Business Days",
+        "description": "The PlayStation 3 introduced Blu-ray gaming and online multiplayer via PlayStation Network. Powered by the Cell Broadband Engine, it delivered cinematic gaming experiences and strong exclusive titles.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 13,
+        "reviews": [],
+        "rating": 0,
+        "sales": 0,
+        "createdOn": "2026-02-28T05:00:11.891Z",
+        "additionalDetails": {
+            "specifications": "Cell Broadband Engine 3.2GHz, RSX GPU 230 GFLOPS, 256MB XDR RAM + 256MB GDDR3",
+            "colors": [
+                "Black"
+            ]
+        }
+    },
+    {
+        "id": "002",
+        "productImages": [
+            "https://imgs.search.brave.com/tVFiMImH8_fa90c2kDMlAvuUjohYZuehHEGBFKbYBnM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9ydWtt/aW5pbTIuZmxpeGNh/cnQuY29tL2ltYWdl/LzMwMC8zMDAvam1w/Nzl1ODAvZ2FtaW5n/Y29uc29sZS9lL2gv/ZC8yLXBzNC1wcm8t/NTAwLW1pbGxpb24t/bGltaXRlZC1lZGl0/aW9uLXNvbnktbmEt/b3JpZ2luYWwtaW1h/ZjlqZXBlZWp5Y2J4/Zi5qcGVnP3E9OTA"
+        ],
+        "productName": "Playstation 4",
+        "productType": "Console",
+        "price": 29990,
+        "discountPercentage": 15,
+        "displayPrice": 25491,
+        "stock": 5000000000,
+        "deliveryIn": "3-5 Business Days",
+        "description": "The PlayStation 4 offers powerful HD gaming with a massive exclusive game library. Featuring smooth performance and social sharing capabilities, it remains one of Sony’s most successful consoles.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 16,
+        "reviews": [],
+        "rating": 0,
+        "sales": 0,
+        "createdOn": "2026-02-28T04:57:07.553Z",
+        "additionalDetails": {
+            "specifications": "AMD Jaguar 8-Core CPU 1.6GHz, 1.84 TFLOPS GPU, 8GB GDDR5 RAM",
+            "colors": [
+                "Jet Black",
+                "Glacier White"
+            ]
+        }
+    },
+    {
+        "id": "001",
+        "productImages": [
+            "https://imgs.search.brave.com/lU6jxawmblV-XknFiu_IXODS8V3Gl0ZcnYJgHO3d28E/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9ydWtt/aW5pbTIuZmxpeGNh/cnQuY29tL2ltYWdl/LzQxNi80MTYveGlm/MHEvZ2FtaW5nY29u/c29sZS92LzAvaC8x/MDAwLWdiLWludGVy/bmFsLXN0b3JhZ2Ut/dWx0cmEtZmFzdC1z/c2Qtc29ueS1wczUt/cHJvLWNvbnNvbGUt/dGhlLW9yaWdpbmFs/LWltYWhoZWRnZHV5/cWpjZGYuanBlZz9x/PTcwJmNyb3A9ZmFs/c2U"
+        ],
+        "productName": "Playstation 5",
+        "productType": "Console",
+        "price": 50000,
+        "discountPercentage": 10,
+        "displayPrice": 45000,
+        "stock": 50000000000,
+        "deliveryIn": "4-5 Business Days",
+        "description": "Released in 2020, the PlayStation 5 is Sony’s current-generation console featuring ultra-fast SSD storage for near-instant load times, ray tracing for realistic lighting, and the innovative DualSense controller with haptic feedback and adaptive triggers. It supports 4K gaming (and up to 120 FPS in supported titles), backward compatibility with most PS4 games, and comes in both standard (disc) and Digital Edition models.",
+        "returnPolicy": "None",
+        "refundPolicy": "None",
+        "minAge": 16,
+        "reviews": [],
+        "rating": 0,
+        "sales": 0,
+        "createdOn": "2026-02-28T04:51:17.663Z",
+        "additionalDetails": {
+            "specifications": "Custom AMD Zen 2 8-core CPU (3.5 GHz), RDNA 2 GPU (~10.28 TFLOPS), 16 GB GDDR6 RAM",
+            "colors": [
+                "Black",
+                "White",
+                "Custom"
+            ]
+        }
+    }
+]

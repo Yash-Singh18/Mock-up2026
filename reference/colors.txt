@@ -1,0 +1,43 @@
+# Dark Tactical Theme Palette
+
+# Backgrounds
+bg-primary: #0A0A0A
+bg-secondary: #121212
+bg-tertiary: #1A1A1A
+
+# Text
+text-primary: #FFFFFF
+text-secondary: #A0A0A0
+text-muted: #666666
+
+# Accents (Valorant Energy)
+accent-red: #FF4655
+accent-red-hover: #E03E4A
+accent-gold: #FCE876
+
+# UI Elements
+border-color: #2A2A2A
+glass-bg: rgba(18, 18, 18, 0.7)
+glass-border: rgba(255, 255, 255, 0.1)
+
+
+# For light mode
+
+☀️ Light Tactical Theme Palette (Valorant Style)
+🌤 Backgrounds
+bg-primary: #F8F9FB        # Soft off-white (easy on eyes)
+bg-secondary: #FFFFFF      # Pure white sections/cards
+bg-tertiary: #F1F2F4       # Subtle contrast blocks
+🖋 Text
+text-primary: #111111      # Near black (clean, sharp)
+text-secondary: #444444    # Secondary text
+text-muted: #777777        # Muted labels
+🔥 Accents (Valorant Energy Maintained)
+accent-red: #FF4655        # Same signature red
+accent-red-hover: #E03E4A  # Same hover (still hits hard)
+accent-gold: #C9A227      # Slightly darker gold for contrast
+
+🧊 UI Elements
+border-color: #E5E7EB        # Light neutral border
+glass-bg: rgba(255,255,255,0.7)
+glass-border: rgba(0,0,0,0.08)

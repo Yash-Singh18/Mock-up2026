@@ -1,0 +1,532 @@
+/* ============================================
+   PRODUCT CARD — VALORANT TACTICAL REDESIGN
+   ============================================ */
+
+.product-card {
+    width: 100%;
+    border-radius: 4px;
+    overflow: hidden;
+    cursor: pointer;
+    background: linear-gradient(160deg, rgba(30, 26, 26, 0.95) 0%, rgba(22, 18, 18, 0.98) 100%);
+    border: 1px solid rgba(255, 70, 85, 0.18);
+    transition: border-color 0.35s ease, box-shadow 0.35s ease, transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+
+    /* Tactical corner brackets */
+    clip-path: polygon(0 0,
+            calc(100% - 14px) 0,
+            100% 14px,
+            100% 100%,
+            14px 100%,
+            0 calc(100% - 14px));
+
+    box-shadow:
+        0 0 0 1px rgba(255, 70, 85, 0.06),
+        0 8px 32px rgba(0, 0, 0, 0.5),
+        inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+/* Top-left red bracket */
+.product-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 32px;
+    height: 2px;
+    background: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+    z-index: 20;
+    transition: width 0.4s ease;
+}
+
+/* Left-top red bracket vertical */
+.product-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 2px;
+    height: 32px;
+    background: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+    z-index: 20;
+    transition: height 0.4s ease;
+}
+
+/* Scanline overlay */
+.product-image-container::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(0deg,
+            transparent,
+            transparent 3px,
+            rgba(255, 255, 255, 0.015) 3px,
+            rgba(255, 255, 255, 0.015) 4px);
+    pointer-events: none;
+    z-index: 5;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.product-card:hover {
+    border-color: rgba(255, 70, 85, 0.5);
+    transform: translateY(-4px);
+    box-shadow:
+        0 0 0 1px rgba(255, 70, 85, 0.2),
+        var(--glow-red),
+        0 0 60px rgba(252, 232, 118, 0.06),
+        0 20px 50px rgba(0, 0, 0, 0.6),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.product-card:hover::before {
+    width: 60px;
+}
+
+.product-card:hover::after {
+    height: 60px;
+}
+
+.product-card:hover .product-image-container::after {
+    opacity: 1;
+}
+
+/* ── Image Container ── */
+.product-image-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: linear-gradient(135deg, #1a1414 0%, #0e0c0c 50%, #1a1414 100%);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Ambient glow behind image */
+.product-image-container::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse at 50% 60%, rgba(255, 70, 85, 0.12) 0%, transparent 65%),
+        radial-gradient(ellipse at 80% 20%, rgba(252, 232, 118, 0.06) 0%, transparent 45%);
+    z-index: 1;
+    transition: opacity 0.4s ease;
+}
+
+.product-card:hover .product-image-container::before {
+    opacity: 1.5;
+}
+
+.product-image {
+    width: 88%;
+    height: 88%;
+    object-fit: contain;
+    transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    position: relative;
+    z-index: 2;
+    filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.6));
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.08) translateY(-4px);
+}
+
+/* ── Tags ── */
+.product-tag {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: var(--text-primary);
+    color: var(--bg-primary);
+    padding: 3px 10px;
+    font-family: var(--font-display);
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 0;
+    z-index: 10;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 4px 100%);
+}
+
+.discount-tag {
+    background: linear-gradient(90deg, var(--accent-red), #c0392b);
+    color: var(--text-primary);
+    box-shadow: var(--glow-red-sm);
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 4px 100%);
+}
+
+/* ── Image Nav Buttons ── */
+.img-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(10, 8, 8, 0.75);
+    color: var(--text-secondary);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 30px;
+    height: 30px;
+    border-radius: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 10;
+    transition: all 0.2s ease;
+    backdrop-filter: blur(8px);
+    clip-path: polygon(3px 0%, 100% 0%, calc(100% - 3px) 100%, 0% 100%);
+}
+
+.img-nav-btn:hover {
+    background: var(--accent-red);
+    color: var(--text-primary);
+    border-color: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+}
+
+.img-nav-btn.prev {
+    left: 10px;
+}
+
+.img-nav-btn.next {
+    right: 10px;
+}
+
+/* ── Image Dots ── */
+.img-dots {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 5px;
+    z-index: 10;
+    background: rgba(8, 6, 6, 0.55);
+    padding: 4px 8px;
+    border-radius: 0;
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.img-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 0;
+    background-color: rgba(255, 255, 255, 0.28);
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.img-dot.active {
+    background-color: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+    width: 14px;
+}
+
+/* ── Info Section ── */
+.product-info {
+    padding: 16px 18px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex-grow: 1;
+    position: relative;
+
+    /* Subtle top separator with gold glint */
+    border-top: 1px solid rgba(255, 70, 85, 0.15);
+    background: linear-gradient(180deg, rgba(255, 70, 85, 0.04) 0%, transparent 40%);
+}
+
+/* Bottom-right gold corner bracket */
+.product-info::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 14px;
+    width: 24px;
+    height: 1px;
+    background: var(--accent-gold);
+    box-shadow: var(--glow-gold-sm);
+    opacity: 0;
+    transition: opacity 0.35s ease, width 0.35s ease;
+}
+
+.product-info::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 1px;
+    height: 24px;
+    background: var(--accent-gold);
+    box-shadow: var(--glow-gold-sm);
+    opacity: 0;
+    transition: opacity 0.35s ease, height 0.35s ease;
+}
+
+.product-card:hover .product-info::before,
+.product-card:hover .product-info::after {
+    opacity: 1;
+}
+
+.product-card:hover .product-info::before {
+    width: 40px;
+}
+
+.product-card:hover .product-info::after {
+    height: 40px;
+}
+
+/* ── Product Name ── */
+.product-name {
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    line-height: 1.35;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    transition: color 0.25s ease, text-shadow 0.25s ease;
+}
+
+.product-card:hover .product-name {
+    color: var(--text-primary);
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
+}
+
+/* ── Price Row ── */
+.version-toggle {
+    display: flex;
+    background: rgba(10, 8, 8, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    padding: 2px;
+    margin-bottom: 8px;
+}
+
+.version-btn {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    font-size: 11px;
+    font-weight: 600;
+    font-family: var(--font-display);
+    padding: 6px 0;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: all 0.2s ease;
+}
+
+.version-btn.active {
+    background: var(--accent-red);
+    color: var(--text-primary);
+    box-shadow: var(--glow-red-sm);
+}
+
+.product-price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 8px;
+    border-top: 1px solid rgba(56, 56, 56, 0.6);
+}
+
+.price-container {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.display-price {
+    font-family: var(--font-display);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: 0.04em;
+    transition: color 0.25s ease, text-shadow 0.25s ease;
+}
+
+.product-card:hover .display-price {
+    color: var(--accent-gold);
+    text-shadow: var(--glow-gold-sm);
+}
+
+.original-price {
+    font-size: 13px;
+    color: var(--text-muted);
+    text-decoration: line-through;
+    font-family: var(--font-body);
+}
+
+/* ── Add to Cart Button ── */
+.add-to-cart-btn {
+    background: rgba(255, 70, 85, 0.1);
+    color: var(--accent-red);
+    width: 38px;
+    height: 38px;
+    border-radius: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.25s ease;
+    border: 1px solid rgba(255, 70, 85, 0.35);
+    clip-path: polygon(4px 0%, 100% 0%, calc(100% - 4px) 100%, 0% 100%);
+    box-shadow: 0 0 8px rgba(255, 70, 85, 0.15), inset 0 0 8px rgba(255, 70, 85, 0.06);
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.add-to-cart-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--accent-red);
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform 0.25s ease;
+    z-index: 0;
+}
+
+.add-to-cart-btn svg,
+.add-to-cart-btn>* {
+    position: relative;
+    z-index: 1;
+}
+
+.add-to-cart-btn:hover {
+    color: var(--text-primary);
+    border-color: var(--accent-red);
+    transform: translateY(-2px);
+    box-shadow: var(--glow-red);
+}
+
+.add-to-cart-btn:hover::before {
+    transform: scaleY(1);
+}
+
+/* ── Cart Counter ── */
+.add-to-cart-btn.added {
+    background: rgba(46, 204, 113, 0.1);
+    color: #2ecc71;
+    border-color: rgba(46, 204, 113, 0.3);
+    cursor: pointer;
+}
+
+.add-to-cart-btn.added:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 10px rgba(255, 70, 85, 0.4);
+    background: rgba(255, 70, 85, 0.15);
+    color: var(--accent-red);
+    border-color: rgba(255, 70, 85, 0.4);
+}
+
+.add-to-cart-btn.added::before {
+    display: none;
+}
+
+.cart-counter {
+    display: flex;
+    align-items: center;
+    background: rgba(10, 8, 8, 0.6);
+    border: 1px solid rgba(255, 70, 85, 0.35);
+    border-radius: 2px;
+    height: 38px;
+    overflow: hidden;
+    clip-path: polygon(4px 0%, 100% 0%, calc(100% - 4px) 100%, 0% 100%);
+    box-shadow: inset 0 0 8px rgba(255, 70, 85, 0.05);
+}
+
+.counter-btn {
+    background: transparent;
+    color: var(--text-primary);
+    border: none;
+    width: 32px;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.counter-btn:hover {
+    background: rgba(255, 70, 85, 0.15);
+    color: var(--accent-red);
+}
+
+.counter-val {
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+    min-width: 24px;
+    text-align: center;
+    user-select: none;
+}
+
+/* Light Mode Overrides */
+
+[data-theme="light"] .product-card {
+    background: linear-gradient(160deg, rgba(255, 255, 255, 0.95) 0%, rgba(245, 245, 245, 0.98) 100%);
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06), 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="light"] .product-card:hover {
+    box-shadow: 0 0 0 1px rgba(255, 70, 85, 0.2), var(--glow-red), 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+[data-theme="light"] .product-image-container {
+    background: linear-gradient(135deg, #f0f0f0 0%, #ffffff 50%, #f0f0f0 100%);
+}
+
+[data-theme="light"] .img-nav-btn {
+    background: rgba(255, 255, 255, 0.75);
+    border-color: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="light"] .img-dots {
+    background: rgba(255, 255, 255, 0.55);
+    border-color: rgba(0, 0, 0, 0.08);
+}
+
+[data-theme="light"] .img-dot {
+    background-color: rgba(0, 0, 0, 0.28);
+}
+
+[data-theme="light"] .img-dot.active {
+    background-color: var(--accent-red);
+}
+
+[data-theme="light"] .cart-counter {
+    background: rgba(255, 255, 255, 0.6);
+}
+
+[data-theme="light"] .version-toggle {
+    background: rgba(0, 0, 0, 0.05);
+    border-color: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="light"] .version-btn {
+    color: #666;
+}
+
+[data-theme="light"] .version-btn.active {
+    background: var(--accent-red);
+    color: #fff;
+}

@@ -1,0 +1,770 @@
+/* ============================================
+   VALORANT DARK TACTICAL THEME
+   Admin Dashboard CSS
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Barlow:wght@300;400;500;600&display=swap');
+
+/* ── CSS Variables ── */
+:root {
+    --bg-primary: #181818;
+    --bg-secondary: #212121;
+    --bg-tertiary: var(--border-color);
+
+    --text-primary: var(--text-primary);
+    --text-secondary: #C8C8C8;
+    --text-muted: #888888;
+
+    --accent-red: var(--accent-red);
+    --accent-red-hover: #E03E4A;
+    --accent-gold: var(--accent-gold);
+
+    --border-color: #383838;
+    --glass-bg: rgba(22, 20, 20, 0.72);
+    --glass-border: rgba(255, 255, 255, 0.1);
+
+    /* glow tokens */
+    --glow-red: 0 0 18px rgba(255, 70, 85, 0.55), 0 0 40px rgba(255, 70, 85, 0.25);
+    --glow-gold: 0 0 18px rgba(252, 232, 118, 0.5), 0 0 40px rgba(252, 232, 118, 0.2);
+    --glow-red-sm: 0 0 8px rgba(255, 70, 85, 0.6);
+    --glow-gold-sm: 0 0 8px rgba(252, 232, 118, 0.6);
+
+    --font-display: 'Rajdhani', sans-serif;
+    --font-body: 'Barlow', sans-serif;
+}
+
+/* ── Full-Page Image Background ── */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background: url('https://images4.alphacoders.com/136/1363796.jpeg') center center / cover no-repeat;
+}
+
+/* Warm dark tint + subtle ambient glows over the bg image */
+body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background:
+        radial-gradient(ellipse at 70% 35%, rgba(255, 70, 85, 0.1) 0%, transparent 55%),
+        radial-gradient(ellipse at 15% 75%, rgba(252, 232, 118, 0.08) 0%, transparent 50%),
+        rgba(12, 10, 10, 0.78);
+    pointer-events: none;
+}
+
+/* Scanline texture for tactical feel */
+.admin-dashboard::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    background: repeating-linear-gradient(0deg,
+            transparent,
+            transparent 3px,
+            rgba(255, 255, 255, 0.012) 3px,
+            rgba(255, 255, 255, 0.012) 4px);
+    pointer-events: none;
+}
+
+/* ── Admin Container ── */
+.admin-dashboard {
+    position: relative;
+    z-index: 1;
+    padding: 4rem 2rem;
+    min-height: 100vh;
+    background-color: transparent;
+    color: var(--text-primary);
+    font-family: var(--font-body);
+}
+
+/* ── Admin Header ── */
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2.5rem;
+    padding-bottom: 1.2rem;
+    border-bottom: 1px solid rgba(255, 70, 85, 0.3);
+    position: relative;
+    filter: drop-shadow(0 2px 14px rgba(255, 70, 85, 0.18));
+}
+
+/* glowing left-edge red bar */
+.admin-header::before {
+    content: '';
+    position: absolute;
+    left: -2rem;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(to bottom, var(--accent-red), transparent);
+    box-shadow: var(--glow-red-sm);
+}
+
+.admin-header h2 {
+    font-family: var(--font-display);
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-primary);
+    position: relative;
+    text-shadow:
+        0 0 24px rgba(255, 70, 85, 0.45),
+        0 0 60px rgba(255, 70, 85, 0.15);
+}
+
+/* gold glowing underline on title */
+.admin-header h2::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 45%;
+    height: 2px;
+    background: var(--accent-gold);
+    box-shadow: var(--glow-gold-sm);
+}
+
+/* ── Logout Button ── */
+.logout-btn {
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    background-color: transparent;
+    color: var(--accent-red);
+    border: 1px solid var(--accent-red);
+    padding: 0.6rem 1.4rem;
+    border-radius: 2px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: color 0.25s, box-shadow 0.25s;
+    clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
+    box-shadow: var(--glow-red-sm), inset 0 0 12px rgba(255, 70, 85, 0.08);
+}
+
+.logout-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--accent-red);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.25s ease;
+    z-index: -1;
+}
+
+.logout-btn:hover {
+    color: var(--text-primary);
+    box-shadow: var(--glow-red);
+}
+
+.logout-btn:hover::before {
+    transform: scaleX(1);
+}
+
+/* ── Notification ── */
+.admin-notification {
+    background: linear-gradient(90deg, rgba(252, 232, 118, 0.14), rgba(252, 232, 118, 0.04));
+    border: 1px solid rgba(252, 232, 118, 0.4);
+    border-left: 3px solid var(--accent-gold);
+    color: var(--accent-gold);
+    padding: 1rem 1.4rem;
+    border-radius: 3px;
+    margin-bottom: 2rem;
+    text-align: center;
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    animation: slideDown 0.3s ease-out;
+    box-shadow: var(--glow-gold), inset 0 0 24px rgba(252, 232, 118, 0.05);
+    text-shadow: var(--glow-gold-sm);
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-16px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* ── Grid Layout ── */
+.admin-content-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+    .admin-content-grid {
+        grid-template-columns: 1.2fr 1.8fr;
+    }
+}
+
+/* ── Panels (Form + Table) ── */
+.admin-form-section,
+.admin-table-section {
+    background: var(--glass-bg);
+    backdrop-filter: blur(18px) saturate(1.3);
+    -webkit-backdrop-filter: blur(18px) saturate(1.3);
+    border-radius: 4px;
+    padding: 2rem;
+    border: 1px solid rgba(255, 70, 85, 0.2);
+    box-shadow:
+        0 0 0 1px rgba(255, 70, 85, 0.07),
+        var(--glow-red),
+        0 0 60px rgba(252, 232, 118, 0.06),
+        0 24px 50px rgba(0, 0, 0, 0.5),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    position: relative;
+    overflow: hidden;
+    transition: box-shadow 0.35s, border-color 0.35s;
+}
+
+.admin-form-section:hover,
+.admin-table-section:hover {
+    border-color: rgba(255, 70, 85, 0.35);
+    box-shadow:
+        0 0 0 1px rgba(255, 70, 85, 0.15),
+        0 0 28px rgba(255, 70, 85, 0.5),
+        0 0 65px rgba(255, 70, 85, 0.22),
+        0 0 90px rgba(252, 232, 118, 0.1),
+        0 24px 50px rgba(0, 0, 0, 0.55),
+        inset 0 1px 0 rgba(255, 255, 255, 0.07);
+}
+
+/* glowing red top-left corner bracket */
+.admin-form-section::before,
+.admin-table-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 48px;
+    height: 2px;
+    background: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+}
+
+.admin-form-section::after,
+.admin-table-section::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 2px;
+    height: 48px;
+    background: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+}
+
+.admin-form-section h3,
+.admin-table-section h3 {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-primary);
+    margin: 0 0 1.5rem;
+    text-shadow: 0 0 18px rgba(255, 70, 85, 0.3);
+    position: relative;
+    padding-bottom: 0.6rem;
+}
+
+/* gold glowing underline on panel headings */
+.admin-form-section h3::after,
+.admin-table-section h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 32%;
+    height: 1px;
+    background: var(--accent-gold);
+    box-shadow: var(--glow-gold-sm);
+}
+
+.section-title {
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+    margin: 1.5rem 0 1rem;
+}
+
+/* ── Form Elements ── */
+.admin-add-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-group,
+.form-group-full {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+}
+
+.form-row-multi {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 1rem;
+}
+
+/* ── Genre Grid Select ── */
+.genre-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    max-height: 180px;
+    overflow-y: auto;
+    padding: 0.8rem;
+    background-color: rgba(18, 14, 14, 0.75);
+    border: 1px solid var(--border-color);
+    border-radius: 2px;
+}
+
+.genre-pill {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    padding: 0.35rem 0.7rem;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.genre-pill:hover {
+    border-color: var(--accent-red);
+    color: var(--text-primary);
+}
+
+.genre-pill.active {
+    background: var(--accent-red);
+    color: white;
+    border-color: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+}
+
+.admin-add-form label {
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+.admin-add-form input,
+.admin-add-form textarea,
+.admin-select {
+    background-color: rgba(18, 14, 14, 0.75);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    padding: 0.8rem 1rem;
+    border-radius: 2px;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.admin-select option {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+}
+
+.admin-add-form input::placeholder,
+.admin-add-form textarea::placeholder {
+    color: var(--text-muted);
+}
+
+.admin-add-form input:focus,
+.admin-add-form textarea:focus,
+.admin-select:focus {
+    outline: none;
+    border-color: var(--accent-red);
+    box-shadow:
+        0 0 0 2px rgba(255, 70, 85, 0.2),
+        var(--glow-red-sm),
+        inset 0 0 10px rgba(255, 70, 85, 0.06);
+}
+
+/* ── Submit Button ── */
+.admin-submit-btn {
+    margin-top: 1rem;
+    background: var(--accent-red);
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 2px;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+    transition: background-color 0.2s, transform 0.15s, box-shadow 0.2s;
+    box-shadow: var(--glow-red);
+}
+
+.admin-submit-btn::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.admin-submit-btn:hover {
+    background-color: var(--accent-red-hover);
+    transform: translateY(-2px);
+    box-shadow: var(--glow-red), 0 10px 24px rgba(255, 70, 85, 0.45);
+}
+
+.admin-submit-btn:hover::after {
+    left: 160%;
+}
+
+/* ── Table ── */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.products-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.products-table th {
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--accent-gold);
+    font-weight: 600;
+    padding: 0.8rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(252, 232, 118, 0.22);
+    text-shadow: var(--glow-gold-sm);
+}
+
+.products-table td {
+    padding: 0.9rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(56, 56, 56, 0.55);
+    font-size: 0.93rem;
+    color: var(--text-secondary);
+    transition: color 0.2s, background-color 0.2s;
+}
+
+.products-table tr:hover td {
+    color: var(--text-primary);
+    background-color: rgba(255, 70, 85, 0.06);
+}
+
+.table-thumb {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    border-radius: 2px;
+    background-color: var(--bg-tertiary);
+    border: 1px solid var(--border-color);
+}
+
+/* ── Remove Button ── */
+.remove-btn {
+    background-color: transparent;
+    color: var(--accent-red);
+    border: 1px solid rgba(255, 70, 85, 0.5);
+    padding: 0.35rem 0.8rem;
+    border-radius: 2px;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.78rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.2s;
+    clip-path: polygon(4px 0%, 100% 0%, calc(100% - 4px) 100%, 0% 100%);
+    box-shadow: 0 0 6px rgba(255, 70, 85, 0.22);
+}
+
+.remove-btn:hover {
+    background-color: var(--accent-red);
+    border-color: var(--accent-red);
+    color: white;
+    box-shadow: var(--glow-red);
+}
+
+/* ── Login Screen ── */
+.admin-login-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.admin-login-form {
+    background: rgba(20, 16, 16, 0.8);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+    padding: 3rem;
+    border: 1px solid rgba(255, 70, 85, 0.28);
+    border-top: 2px solid var(--accent-red);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 400px;
+    position: relative;
+    clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 16px 100%, 0 calc(100% - 16px));
+    box-shadow:
+        var(--glow-red),
+        0 0 80px rgba(252, 232, 118, 0.09),
+        0 30px 60px rgba(0, 0, 0, 0.6);
+}
+
+/* gold glowing bottom-right corner bracket */
+.admin-login-form::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 16px;
+    width: 48px;
+    height: 2px;
+    background: var(--accent-gold);
+    box-shadow: var(--glow-gold-sm);
+}
+
+.admin-login-form::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 2px;
+    height: 48px;
+    background: var(--accent-gold);
+    box-shadow: var(--glow-gold-sm);
+}
+
+.admin-login-form h2 {
+    font-family: var(--font-display);
+    text-align: center;
+    margin: 0;
+    color: var(--text-primary);
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    text-shadow:
+        0 0 22px rgba(255, 70, 85, 0.55),
+        0 0 55px rgba(255, 70, 85, 0.2);
+}
+
+.admin-login-form input {
+    background-color: rgba(16, 12, 12, 0.82);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    padding: 1rem;
+    border-radius: 2px;
+    font-size: 1rem;
+    font-family: var(--font-body);
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.admin-login-form input::placeholder {
+    color: var(--text-muted);
+}
+
+.admin-login-form input:focus {
+    outline: none;
+    border-color: var(--accent-red);
+    box-shadow: 0 0 0 2px rgba(255, 70, 85, 0.2), var(--glow-red-sm);
+}
+
+.admin-login-form button {
+    background: var(--accent-red);
+    color: white;
+    border: none;
+    padding: 1rem;
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    cursor: pointer;
+    clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+    position: relative;
+    overflow: hidden;
+    transition: background-color 0.2s, transform 0.15s, box-shadow 0.2s;
+    box-shadow: var(--glow-red);
+}
+
+.admin-login-form button:hover {
+    background-color: var(--accent-red-hover);
+    transform: translateY(-2px);
+    box-shadow: var(--glow-red), 0 10px 24px rgba(255, 70, 85, 0.45);
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--accent-red);
+    border-radius: 0;
+    box-shadow: var(--glow-red-sm);
+}
+
+/* ============================================
+   NAV BUTTONS — Product / Credit Requests / Delivery Management
+   Drop these into your existing stylesheet,
+   ideally right before the .logout-btn block.
+   ============================================ */
+
+/* ── Header Action Group ── */
+/* Wrap your nav buttons + logout in a div.header-actions */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+}
+
+/* ── Base Nav Button ── */
+.nav-btn {
+    font-family: var(--font-display);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    padding: 0.55rem 1.2rem;
+    border-radius: 2px;
+    position: relative;
+    overflow: hidden;
+    transition:
+        color 0.22s ease,
+        background 0.22s ease,
+        border-color 0.22s ease,
+        box-shadow 0.22s ease,
+        transform 0.15s ease;
+
+    /* Always-visible ghost style */
+    background-color: rgba(255, 255, 255, 0.06);
+    color: var(--text-secondary);
+    /* #C8C8C8 — readable on dark */
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.07),
+        0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+/* Shimmer sweep on hover */
+.nav-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--accent-red);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.22s ease;
+    z-index: -1;
+}
+
+/* ── Hover State ── */
+.nav-btn:hover {
+    color: var(--text-primary);
+    background-color: transparent;
+    border-color: var(--accent-red);
+    box-shadow:
+        var(--glow-red-sm),
+        0 0 28px rgba(255, 70, 85, 0.22),
+        inset 0 0 12px rgba(255, 70, 85, 0.1);
+    transform: translateY(-1px);
+}
+
+.nav-btn:hover::before {
+    transform: scaleX(1);
+}
+
+/* ── Active / Current Page State ── */
+/* Add class="nav-btn nav-btn--active" to the currently selected page */
+.nav-btn--active {
+    color: var(--accent-gold);
+    background-color: rgba(252, 232, 118, 0.08);
+    border-color: rgba(252, 232, 118, 0.38);
+    box-shadow:
+        var(--glow-gold-sm),
+        inset 0 0 14px rgba(252, 232, 118, 0.06);
+    text-shadow: var(--glow-gold-sm);
+}
+
+/* Gold underline accent for active button */
+.nav-btn--active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 12%;
+    width: 76%;
+    height: 2px;
+    background: var(--accent-gold);
+    box-shadow: var(--glow-gold-sm);
+}
+
+/* Active + hover: red takeover still works */
+.nav-btn--active:hover {
+    color: var(--text-primary);
+    border-color: var(--accent-red);
+    box-shadow: var(--glow-red), 0 6px 18px rgba(255, 70, 85, 0.3);
+    text-shadow: none;
+}
+
+.nav-btn--active:hover::after {
+    display: none;
+}

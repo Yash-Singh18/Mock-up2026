@@ -1,0 +1,206 @@
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.video-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.bg-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom,
+            rgba(10, 10, 10, 0.3) 0%,
+            rgba(10, 10, 10, 0.7) 50%,
+            rgba(10, 10, 10, 1) 100%);
+}
+
+/* Dark overlay that fades in when video is paused */
+.video-pause-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    opacity: 0;
+    transition: opacity 0.6s ease;
+    pointer-events: none;
+}
+
+.video-pause-overlay.active {
+    opacity: 1;
+}
+
+/* ── Video Toggle Button ── */
+.video-toggle-btn {
+    position: absolute;
+    bottom: 100px;
+    right: 30px;
+    z-index: 10;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(8px);
+    transition: all 0.3s ease;
+}
+
+.video-toggle-btn:hover {
+    background: rgba(255, 70, 85, 0.3);
+    border-color: var(--accent-red);
+    transform: scale(1.1);
+}
+
+.hero-content {
+    z-index: 1;
+    text-align: center;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+/* ── Heading with border for visibility ── */
+.hero-headline {
+    font-size: clamp(4rem, 8vw, 7rem);
+    line-height: 1.1;
+    margin-bottom: 32px;
+    color: #ffffff;
+    -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.6);
+    text-shadow:
+        0 0 40px rgba(0, 0, 0, 0.8),
+        0 4px 20px rgba(0, 0, 0, 0.6),
+        0 0 80px rgba(0, 0, 0, 0.4);
+    letter-spacing: 0.04em;
+}
+
+.text-red-accent {
+    color: var(--accent-red);
+    -webkit-text-stroke: 1.5px rgba(255, 70, 85, 0.7);
+    text-shadow:
+        0 0 30px rgba(255, 70, 85, 0.6),
+        0 0 60px rgba(255, 70, 85, 0.3);
+}
+
+/* ── Buttons ── */
+.hero-actions {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Red button */
+.btn-explore {
+    background-color: var(--accent-red, #ff4655);
+    color: #fff;
+    padding: 16px 36px;
+    border: none;
+    border-radius: 4px;
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-explore::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.15);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.btn-explore:hover::after {
+    opacity: 1;
+}
+
+.btn-explore:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(255, 70, 85, 0.4);
+}
+
+/* White button */
+.btn-secondary {
+    background: #ffffff;
+    color: #111;
+    padding: 16px 36px;
+    border: none;
+    border-radius: 4px;
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-secondary::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.btn-secondary:hover::after {
+    opacity: 1;
+}
+
+.btn-secondary:hover {
+    color: #111;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(255, 255, 255, 0.2);
+}
+
+/* ── Scroll indicator ── */
+.scroll-indicator {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .video-toggle-btn {
+        bottom: 90px;
+        right: 16px;
+    }
+}

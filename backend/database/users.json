@@ -1,0 +1,385 @@
+[
+    {
+        "armsoryID": "ARM-1772219059202",
+        "userid": 14954,
+        "username": "Yash testing",
+        "useremail": "yash1812ys@gmail.com",
+        "userpassword": "Yash@1812",
+        "credits points": 7375239,
+        "user addresses": [
+            "Address 1"
+        ],
+        "age": 18,
+        "subscriptionType": "free-tier",
+        "subscriptionValidity": "lifetime",
+        "communities": [
+            "game1000",
+            "global",
+            "game1002"
+        ],
+        "gamesowned": [
+            "game1002",
+            "game10112",
+            "game1001"
+        ],
+        "bio": "Im part of MOCK up 2026\n",
+        "socials": {
+            "instagram": "",
+            "discord": "",
+            "facebook": ""
+        },
+        "socialsRewarded": [],
+        "followers": [
+            "ARM-1772253188205",
+            "ARM-1772229693894",
+            "ARM-1772263920138"
+        ],
+        "following": [
+            "ARM-1772253188205"
+        ],
+        "dynamicDuo": null,
+        "dynamicDuoRequest": null,
+        "badges": [],
+        "popPoints": 10,
+        "badgeCount": {
+            "spark": 2,
+            "phantom": 0,
+            "legend": 0,
+            "warlord": 0,
+            "apex": 0
+        },
+        "profilePic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWhSp1bNYoAXnrW4xfVC1PZzD7dDdn9SNImA&s"
+    },
+    {
+        "armsoryID": "ARM-1772229693894",
+        "userid": 70616,
+        "username": "Yash",
+        "useremail": "singhyash1812ys@gmail.com",
+        "userpassword": "Yash@1812",
+        "credits points": 5510,
+        "user addresses": [],
+        "age": 19,
+        "subscriptionType": "free-tier",
+        "subscriptionValidity": "lifetime",
+        "communities": [
+            "game1002",
+            "global",
+            "game1000",
+            "g-003",
+            "game1001",
+            "g-001"
+        ],
+        "gamesowned": [],
+        "bio": "Im good at chess",
+        "socials": {
+            "instagram": "insta.com",
+            "discord": "",
+            "facebook": ""
+        },
+        "socialsRewarded": [
+            "instagram"
+        ],
+        "followers": [
+            "ARM-1772341621696"
+        ],
+        "following": [
+            "ARM-1772219059202",
+            "ARM-1772341621696"
+        ],
+        "dynamicDuo": null,
+        "dynamicDuoRequest": null,
+        "badges": [],
+        "popPoints": 570,
+        "badgeCount": {
+            "spark": 2,
+            "phantom": 0,
+            "legend": 3,
+            "warlord": 10,
+            "apex": 4
+        },
+        "profilePic": ""
+    },
+    {
+        "armsoryID": "ARM-1772253188205",
+        "userid": 39304,
+        "username": "Aamogh",
+        "useremail": "yash1812212@gmail.com",
+        "userpassword": "Yash@1812",
+        "credits points": 0,
+        "user addresses": [],
+        "age": 12,
+        "subscriptionType": "free-tier",
+        "subscriptionValidity": "lifetime",
+        "communities": [
+            "global",
+            "game1000"
+        ],
+        "gamesowned": [],
+        "bio": "",
+        "socials": {
+            "instagram": "",
+            "discord": "",
+            "facebook": ""
+        },
+        "socialsRewarded": [],
+        "followers": [
+            "ARM-1772219059202"
+        ],
+        "following": [
+            "ARM-1772219059202"
+        ],
+        "dynamicDuo": null,
+        "dynamicDuoRequest": null,
+        "badges": [],
+        "popPoints": 1105,
+        "badgeCount": {
+            "spark": 1,
+            "phantom": 0,
+            "legend": 0,
+            "warlord": 0,
+            "apex": 22
+        },
+        "profilePic": ""
+    },
+    {
+        "armsoryID": "ARM-1772263780432",
+        "userid": 73579,
+        "username": "Kanishka",
+        "useremail": "anirudh.vineet8@gmail.com",
+        "userpassword": "12345678",
+        "credits points": 100,
+        "user addresses": [],
+        "age": 14,
+        "subscriptionType": "free-tier",
+        "subscriptionValidity": "lifetime",
+        "communities": [],
+        "gamesowned": [],
+        "bio": "",
+        "socials": {
+            "instagram": "",
+            "discord": "",
+            "facebook": ""
+        },
+        "socialsRewarded": [],
+        "followers": [],
+        "following": [],
+        "dynamicDuo": null,
+        "dynamicDuoRequest": null,
+        "badges": [],
+        "popPoints": 0,
+        "badgeCount": {
+            "spark": 0,
+            "phantom": 0,
+            "legend": 0,
+            "warlord": 0,
+            "apex": 0
+        },
+        "profilePic": ""
+    },
+    {
+        "armsoryID": "ARM-1772263894058",
+        "userid": 84850,
+        "username": "Anirudh",
+        "useremail": "draco.theonlyone@gmail.com",
+        "userpassword": "12345678",
+        "credits points": 9999999999978176,
+        "user addresses": [
+            "Tsec",
+            "Thadomal"
+        ],
+        "age": 18,
+        "subscriptionType": "free-tier",
+        "subscriptionValidity": "lifetime",
+        "communities": [
+            "global",
+            "game1000",
+            "g-010",
+            "game1002"
+        ],
+        "gamesowned": [],
+        "bio": "",
+        "socials": {
+            "instagram": "",
+            "discord": "",
+            "facebook": ""
+        },
+        "socialsRewarded": [],
+        "followers": [
+            "ARM-1772263920138"
+        ],
+        "following": [
+            "ARM-1772263920138"
+        ],
+        "dynamicDuo": null,
+        "dynamicDuoRequest": null,
+        "badges": [],
+        "popPoints": 10,
+        "badgeCount": {
+            "spark": 2,
+            "phantom": 0,
+            "legend": 0,
+            "warlord": 0,
+            "apex": 0
+        },
+        "profilePic": ""
+    },
+    {
+        "armsoryID": "ARM-1772263920138",
+        "userid": 56360,
+        "username": "Aamogh",
+        "useremail": "ani@gmail.com",
+        "userpassword": "123456",
+        "credits points": 0,
+        "user addresses": [],
+        "age": 18,
+        "subscriptionType": "free-tier",
+        "subscriptionValidity": "lifetime",
+        "communities": [
+            "global"
+        ],
+        "gamesowned": [],
+        "bio": "",
+        "socials": {
+            "instagram": "",
+            "discord": "",
+            "facebook": ""
+        },
+        "socialsRewarded": [],
+        "followers": [
+            "ARM-1772263894058"
+        ],
+        "following": [
+            "ARM-1772219059202",
+            "ARM-1772263894058"
+        ],
+        "dynamicDuo": null,
+        "dynamicDuoRequest": null,
+        "badges": [],
+        "popPoints": 15,
+        "badgeCount": {
+            "spark": 3,
+            "phantom": 0,
+            "legend": 0,
+            "warlord": 0,
+            "apex": 0
+        },
+        "profilePic": "https://imgs.search.brave.com/Seg5TKxrSwTBDtA5yMUdrGApMoadjkcaakCz5ecHJvE/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy90/aHVtYi8yLzI4L1Ry/ZXZvcl9Ob2FoXyUy/ODUzNTU0MTE0MjQz/JTI5XyUyOHBvcnRy/YWl0X2Nyb3AlMjku/anBnLzUxMnB4LVRy/ZXZvcl9Ob2FoXyUy/ODUzNTU0MTE0MjQz/JTI5XyUyOHBvcnRy/YWl0X2Nyb3AlMjku/anBn"
+    },
+    {
+        "armsoryID": "ARM-1772341141497",
+        "userid": 18366,
+        "username": "Yash 2",
+        "useremail": "kuchbhi@gmail.com",
+        "userpassword": "Yash@1812",
+        "credits points": 100,
+        "user addresses": [],
+        "age": 22,
+        "subscriptionType": "free-tier",
+        "subscriptionValidity": "lifetime",
+        "communities": [
+            "global"
+        ],
+        "gamesowned": [],
+        "bio": "maat kar lala mat krr\n",
+        "socials": {
+            "instagram": "",
+            "discord": "",
+            "facebook": ""
+        },
+        "socialsRewarded": [],
+        "followers": [],
+        "following": [],
+        "dynamicDuo": null,
+        "dynamicDuoRequest": null,
+        "badges": [],
+        "popPoints": 0,
+        "badgeCount": {
+            "spark": 0,
+            "phantom": 0,
+            "legend": 0,
+            "warlord": 0,
+            "apex": 0
+        },
+        "profilePic": "data:image/jpeg;base64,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"
+    },
+    {
+        "armsoryID": "ARM-1772341546436",
+        "userid": 57508,
+        "username": "kon hu mei",
+        "useremail": "kk@gmail.ccom",
+        "userpassword": "Yash@1812",
+        "credits points": 100,
+        "user addresses": [],
+        "age": 19,
+        "subscriptionType": "free-tier",
+        "subscriptionValidity": "lifetime",
+        "communities": [
+            "global"
+        ],
+        "gamesowned": [],
+        "bio": "",
+        "socials": {
+            "instagram": "",
+            "discord": "",
+            "facebook": ""
+        },
+        "socialsRewarded": [],
+        "followers": [],
+        "following": [],
+        "dynamicDuo": null,
+        "dynamicDuoRequest": null,
+        "badges": [],
+        "popPoints": 0,
+        "badgeCount": {
+            "spark": 0,
+            "phantom": 0,
+            "legend": 0,
+            "warlord": 0,
+            "apex": 0
+        },
+        "profilePic": ""
+    },
+    {
+        "armsoryID": "ARM-1772341621696",
+        "userid": 27213,
+        "username": "mockup final push",
+        "useremail": "yash112@gmail.com",
+        "userpassword": "Yash@1812",
+        "credits points": 9941527,
+        "user addresses": [
+            "test\n"
+        ],
+        "age": 19,
+        "subscriptionType": "free-tier",
+        "subscriptionValidity": "lifetime",
+        "communities": [
+            "global"
+        ],
+        "gamesowned": [],
+        "bio": "",
+        "socials": {
+            "instagram": "",
+            "discord": "",
+            "facebook": ""
+        },
+        "socialsRewarded": [],
+        "followers": [
+            "ARM-1772229693894"
+        ],
+        "following": [
+            "ARM-1772229693894"
+        ],
+        "dynamicDuo": null,
+        "dynamicDuoRequest": null,
+        "badges": [],
+        "popPoints": 0,
+        "badgeCount": {
+            "spark": 0,
+            "phantom": 0,
+            "legend": 0,
+            "warlord": 0,
+            "apex": 0
+        },
+        "profilePic": ""
+    }
+]

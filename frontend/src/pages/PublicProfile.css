@@ -1,0 +1,773 @@
+/* ============================================
+   PUBLIC PROFILE — VALORANT TACTICAL THEME
+   ============================================ */
+
+.pubprofile-page {
+    padding-top: 100px;
+    min-height: 100vh;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+.pubprofile-loading,
+.pubprofile-error {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 140px);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    letter-spacing: 0.1em;
+    color: var(--text-muted);
+}
+
+.pubprofile-error {
+    color: var(--accent-red);
+}
+
+.pubprofile-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px 24px 100px;
+}
+
+.pp-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    border: 1px solid rgba(255, 70, 85, 0.3);
+    color: var(--accent-red);
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    padding: 8px 16px;
+    cursor: pointer;
+    clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
+    transition: all 0.2s ease;
+    margin-bottom: 24px;
+}
+
+.pp-back-btn:hover {
+    background: rgba(255, 70, 85, 0.08);
+    transform: translateX(-4px);
+}
+
+/* ── Hero ── */
+.pubprofile-hero {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 32px;
+    background: rgba(14, 10, 10, 0.85);
+    border: 1px solid rgba(255, 70, 85, 0.2);
+    clip-path: polygon(0 0, calc(100% - 24px) 0, 100% 24px, 100% 100%, 24px 100%, 0 calc(100% - 24px));
+    box-shadow: var(--glow-red), 0 16px 48px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(16px);
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.pubprofile-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 60px;
+    height: 2px;
+    background: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+}
+
+.pubprofile-hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 2px;
+    height: 60px;
+    background: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+}
+
+.pp-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(255, 70, 85, 0.2), rgba(252, 232, 118, 0.1));
+    border: 2px solid var(--accent-red);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-red);
+    box-shadow: var(--glow-red);
+    position: relative;
+    flex-shrink: 0;
+}
+
+.pp-duo-ring {
+    position: absolute;
+    bottom: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--accent-gold);
+    color: #000;
+    font-family: var(--font-display);
+    font-size: 0.55rem;
+    font-weight: 900;
+    letter-spacing: 0.15em;
+    padding: 2px 8px;
+    border-radius: 2px;
+    box-shadow: var(--glow-gold-sm);
+}
+
+.pp-info {
+    flex: 1;
+}
+
+.pp-username {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin: 0 0 4px;
+    text-shadow: 0 0 20px rgba(255, 70, 85, 0.3);
+}
+
+.pp-armsory-id {
+    font-family: var(--font-display);
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+.pp-sub-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    background: rgba(252, 232, 118, 0.1);
+    border: 1px solid rgba(252, 232, 118, 0.3);
+    color: var(--accent-gold);
+    font-family: var(--font-display);
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.pp-stats-row {
+    display: flex;
+    gap: 28px;
+    margin-bottom: 12px;
+}
+
+.pp-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.pp-stat-val {
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.pp-stat-label {
+    font-family: var(--font-display);
+    font-size: 0.62rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+.pp-bio {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ── Action Buttons ── */
+.pp-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.pp-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    font-family: var(--font-display);
+    font-size: 0.73rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+    border: none;
+    clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.pp-btn--red {
+    background: var(--accent-red);
+    color: #fff;
+    box-shadow: var(--glow-red-sm);
+}
+
+.pp-btn--red:hover {
+    background: var(--accent-red-hover);
+    transform: translateY(-2px);
+}
+
+.pp-btn--ghost {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-secondary);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.pp-btn--ghost:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.pp-btn--gold {
+    background: var(--accent-gold);
+    color: #000;
+    box-shadow: var(--glow-gold-sm);
+    font-weight: 900;
+}
+
+.pp-btn--gold:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--glow-gold);
+}
+
+/* ── Toast ── */
+.pub-toast {
+    position: fixed;
+    top: 90px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    padding: 10px 24px;
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    background: rgba(255, 70, 85, 0.12);
+    border: 1px solid rgba(255, 70, 85, 0.4);
+    color: var(--text-primary);
+}
+
+.pub-toast--success {
+    background: rgba(80, 220, 120, 0.12);
+    border-color: rgba(80, 220, 120, 0.4);
+    color: #5de898;
+}
+
+.pub-toast--error {
+    background: rgba(255, 70, 85, 0.12);
+    border-color: rgba(255, 70, 85, 0.4);
+    color: var(--accent-red);
+}
+
+/* ── Socials ── */
+.pp-socials-card {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    padding: 14px 24px;
+    background: rgba(14, 10, 10, 0.6);
+    border: 1px solid rgba(255, 70, 85, 0.1);
+    margin-bottom: 12px;
+}
+
+.pp-social-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.pp-social-row svg {
+    color: var(--accent-red);
+}
+
+/* ── Duo Banner ── */
+.pp-duo-banner {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 24px;
+    margin-bottom: 12px;
+    background: rgba(252, 232, 118, 0.08);
+    border: 1px solid rgba(252, 232, 118, 0.3);
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    box-shadow: var(--glow-gold-sm);
+}
+
+.pp-duo-zap {
+    color: var(--accent-gold);
+    flex-shrink: 0;
+}
+
+.pp-duo-link {
+    color: var(--accent-gold);
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 0.08em;
+}
+
+.pp-duo-link:hover {
+    text-shadow: var(--glow-gold-sm);
+}
+
+/* ── Grid ── */
+.pp-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+    margin-top: 4px;
+}
+
+.pp-card {
+    background: rgba(14, 10, 10, 0.82);
+    border: 1px solid rgba(255, 70, 85, 0.15);
+    padding: 22px;
+    position: relative;
+    clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+    backdrop-filter: blur(12px);
+}
+
+.pp-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 24px;
+    height: 2px;
+    background: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+}
+
+.pp-card-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin: 0 0 14px;
+}
+
+.pp-empty {
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    letter-spacing: 0.08em;
+    margin: 0;
+}
+
+.pp-community-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 9px 0;
+    border-bottom: 1px solid rgba(255, 70, 85, 0.07);
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-family: var(--font-body);
+    font-size: 0.88rem;
+    transition: color 0.2s;
+}
+
+.pp-community-row:last-child {
+    border-bottom: none;
+}
+
+.pp-community-row:hover {
+    color: var(--accent-gold);
+}
+
+.pp-community-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.pp-member-count {
+    font-family: var(--font-display);
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    letter-spacing: 0.08em;
+}
+
+.pp-mod-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    background: linear-gradient(135deg, #e5e4e2, #a0a0a0);
+    color: #1a1a1a;
+    font-family: var(--font-display);
+    font-size: 0.58rem;
+    font-weight: 900;
+    letter-spacing: 0.15em;
+    border-radius: 2px;
+    box-shadow: 0 0 10px rgba(229, 228, 226, 0.3);
+}
+
+.pp-games-list,
+.pp-badges-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.pp-game-chip,
+.pp-badge-chip {
+    padding: 4px 12px;
+    font-family: var(--font-display);
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    border-radius: 2px;
+    background: rgba(255, 70, 85, 0.08);
+    border: 1px solid rgba(255, 70, 85, 0.2);
+    color: var(--text-secondary);
+}
+
+.pp-badge-chip {
+    background: rgba(252, 232, 118, 0.08);
+    border-color: rgba(252, 232, 118, 0.2);
+    color: var(--accent-gold);
+}
+
+/* Light mode */
+[data-theme="light"] .pubprofile-hero,
+[data-theme="light"] .pp-card {
+    background: rgba(255, 255, 255, 0.94);
+    border-color: rgba(0, 0, 0, 0.1);
+}
+
+/* ── Pop Points Stat ── */
+.pp-stat--pop .pp-stat-val {
+    color: #fbbf24;
+}
+
+.pp-pop-val {
+    display: flex;
+    align-items: center;
+}
+
+/* ── Card full-width override ── */
+.pp-card--full {
+    grid-column: 1 / -1;
+}
+
+/* ── Gift Badge Section ── */
+.pp-gift-section {
+    background: rgba(14, 10, 10, 0.82);
+    border: 1px solid rgba(255, 70, 85, 0.2);
+    padding: 24px;
+    margin-bottom: 16px;
+    clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 16px 100%, 0 calc(100% - 16px));
+    backdrop-filter: blur(12px);
+    position: relative;
+}
+
+.pp-gift-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 32px;
+    height: 2px;
+    background: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+}
+
+.pp-gift-title {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin: 0 0 18px;
+}
+
+.pp-gift-subtitle {
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-transform: none;
+    letter-spacing: 0;
+    font-weight: 400;
+    opacity: 0.7;
+}
+
+.pp-badge-gift-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+}
+
+.pp-badge-gift-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 18px 12px;
+    border-radius: 10px;
+    border: 1px solid color-mix(in srgb, var(--badge-color) 30%, transparent);
+    background: color-mix(in srgb, var(--badge-color) 5%, transparent);
+    transition: background 0.2s, border-color 0.2s;
+    cursor: pointer;
+    text-align: center;
+}
+
+.pp-badge-gift-card:hover {
+    background: color-mix(in srgb, var(--badge-color) 12%, transparent);
+    border-color: color-mix(in srgb, var(--badge-color) 50%, transparent);
+}
+
+.pp-bgc-emoji {
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.pp-bgc-name {
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--badge-color);
+}
+
+.pp-bgc-desc {
+    font-family: var(--font-body);
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    line-height: 1.4;
+}
+
+.pp-bgc-meta {
+    display: flex;
+    gap: 8px;
+    margin-top: 2px;
+}
+
+.pp-bgc-cost {
+    font-family: var(--font-display);
+    font-size: 0.68rem;
+    font-weight: 700;
+    color: #fbbf24;
+    letter-spacing: 0.06em;
+}
+
+.pp-bgc-reward {
+    font-family: var(--font-display);
+    font-size: 0.68rem;
+    font-weight: 700;
+    color: #34d399;
+    letter-spacing: 0.06em;
+}
+
+.pp-bgc-btn {
+    margin-top: 6px;
+    padding: 7px 18px;
+    background: var(--badge-color);
+    color: #000;
+    border: none;
+    border-radius: 4px;
+    font-family: var(--font-display);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: opacity 0.2s, transform 0.15s;
+    clip-path: polygon(4px 0, 100% 0, calc(100% - 4px) 100%, 0 100%);
+}
+
+.pp-bgc-btn:hover:not(:disabled) {
+    opacity: 0.85;
+    transform: translateY(-1px);
+}
+
+.pp-bgc-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* ── Badge Earned Grid ── */
+.pp-badges-earned-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.pp-badge-earned-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid color-mix(in srgb, var(--badge-color) 30%, transparent);
+    background: color-mix(in srgb, var(--badge-color) 6%, transparent);
+    transition: transform 0.15s;
+}
+
+.pp-badge-earned--active {
+    box-shadow: 0 0 12px color-mix(in srgb, var(--badge-color) 30%, transparent);
+}
+
+.pp-badge-earned--zero {
+    opacity: 0.35;
+}
+
+.pp-bei-emoji {
+    font-size: 1.15rem;
+}
+
+.pp-bei-name {
+    font-family: var(--font-display);
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--badge-color);
+    letter-spacing: 0.06em;
+}
+
+.pp-bei-count {
+    font-family: var(--font-display);
+    font-size: 0.82rem;
+    font-weight: 900;
+    color: var(--text-primary);
+}
+
+[data-theme="light"] .pp-gift-section {
+    background: rgba(255, 255, 255, 0.9);
+    border-color: rgba(0, 0, 0, 0.12);
+}
+
+/* ── Responsive: Tablet ── */
+@media (max-width: 768px) {
+    .pubprofile-page {
+        padding-top: 80px;
+    }
+
+    .pubprofile-container {
+        padding: 20px 16px 60px;
+    }
+
+    .pubprofile-hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 24px 20px;
+        clip-path: none;
+        border-radius: 8px;
+    }
+
+    .pubprofile-hero::before,
+    .pubprofile-hero::after {
+        display: none;
+    }
+
+    .pp-avatar {
+        width: 80px;
+        height: 80px;
+    }
+
+    .pp-info {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pp-username {
+        font-size: 1.5rem;
+    }
+
+    .pp-stats-row {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .pp-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .pp-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pp-badge-gift-grid {
+        grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    }
+
+    .pp-socials-card {
+        flex-direction: column;
+        gap: 10px;
+        padding: 12px 16px;
+    }
+
+    .pp-duo-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 10px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .pubprofile-page {
+        padding-top: 60px;
+    }
+
+    .pp-username {
+        font-size: 1.2rem;
+    }
+
+    .pp-stat-val {
+        font-size: 1rem;
+    }
+
+    .pp-btn {
+        padding: 8px 14px;
+        font-size: 0.65rem;
+    }
+
+    .pp-badge-gift-grid {
+        grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    }
+
+    .pp-badge-gift-card {
+        padding: 12px 8px;
+    }
+
+    .pp-bgc-emoji {
+        font-size: 1.5rem;
+    }
+}

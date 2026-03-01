@@ -1,0 +1,412 @@
+/* ============================================
+   BRAND HISTORY — VALORANT TACTICAL TIMELINE
+   ============================================ */
+
+.brand-history-section {
+    width: 100%;
+    padding: 140px 20px;
+    background-color: var(--bg-primary);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.brand-history-section::before {
+    content: '';
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80vw;
+    height: 80vw;
+    background:
+        radial-gradient(ellipse at 60% 40%, rgba(255, 70, 85, 0.07) 0%, transparent 55%),
+        radial-gradient(ellipse at 30% 70%, rgba(252, 232, 118, 0.04) 0%, transparent 50%);
+    z-index: 0;
+    pointer-events: none;
+}
+
+.brand-history-section::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(0deg,
+            transparent,
+            transparent 3px,
+            rgba(255, 255, 255, 0.010) 3px,
+            rgba(255, 255, 255, 0.010) 4px);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* ── Container ── */
+.brand-history-container {
+    width: 100%;
+    max-width: 1300px;
+    z-index: 1;
+    position: relative;
+}
+
+/* ── Section Header ── */
+.section-header {
+    text-align: center;
+    margin-bottom: 110px;
+    position: relative;
+}
+
+.section-header::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -28px;
+    width: 60px;
+    height: 2px;
+    background: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+}
+
+.section-header::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -36px;
+    width: 30px;
+    height: 2px;
+    background: var(--accent-gold);
+    box-shadow: var(--glow-gold-sm);
+}
+
+/* ── Scoped title fix — higher specificity wins the cascade ── */
+.brand-history-section .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 9vw, 5rem) !important;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    color: var(--text-primary);
+    line-height: 0.95;
+    text-shadow:
+        0 0 60px rgba(255, 70, 85, 0.3),
+        0 0 120px rgba(255, 70, 85, 0.1),
+        0 8px 40px rgba(0, 0, 0, 0.7);
+    position: relative;
+}
+
+/* Red accent span */
+.brand-history-section .text-red-accent {
+    color: var(--accent-red);
+    text-shadow: var(--glow-red), 0 0 80px rgba(255, 70, 85, 0.4);
+}
+
+@media (max-width: 900px) {
+    .brand-history-section .section-title {
+        font-size: clamp(3rem, 12vw, 5rem) !important;
+    }
+}
+
+.section-subtitle {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    font-family: var(--font-display);
+    font-weight: 500;
+    margin-top: 8px;
+}
+
+/* ── Timeline Container ── */
+.timeline-container {
+    position: relative;
+    width: 100%;
+    padding: 120px 0 100px;
+    display: flex;
+    justify-content: center;
+}
+
+.timeline-line {
+    position: absolute;
+    top: 50%;
+    left: 2%;
+    right: 2%;
+    height: 2px;
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(255, 70, 85, 0.25) 5%,
+            rgba(255, 70, 85, 0.55) 25%,
+            rgba(252, 232, 118, 0.5) 50%,
+            rgba(255, 70, 85, 0.55) 75%,
+            rgba(255, 70, 85, 0.25) 95%,
+            transparent);
+    transform: translateY(-50%);
+    z-index: 1;
+    box-shadow: 0 0 14px rgba(255, 70, 85, 0.3), 0 0 40px rgba(255, 70, 85, 0.1);
+}
+
+/* ── Timeline Nodes ── */
+.timeline-nodes {
+    display: flex;
+    justify-content: space-evenly;
+    width: 96%;
+    position: relative;
+    z-index: 2;
+}
+
+.timeline-node-wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    padding: 28px 12px;
+    transition: transform 0.3s ease;
+}
+
+.timeline-node-wrapper:hover {
+    transform: scale(1.05);
+}
+
+/* ── Dot ── */
+.timeline-dot {
+    width: 32px;
+    height: 32px;
+    border-radius: 2px;
+    background-color: rgba(18, 14, 14, 0.9);
+    border: 2px solid rgba(255, 70, 85, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 3;
+    clip-path: polygon(4px 0%, 100% 0%, calc(100% - 4px) 100%, 0% 100%);
+}
+
+.dot-inner {
+    width: 10px;
+    height: 10px;
+    border-radius: 1px;
+    background-color: var(--text-muted);
+    transition: all 0.3s ease;
+    clip-path: polygon(2px 0%, 100% 0%, calc(100% - 2px) 100%, 0% 100%);
+}
+
+.timeline-node-wrapper:hover .timeline-dot,
+.timeline-dot.active {
+    border-color: var(--accent-red);
+    box-shadow: var(--glow-red), 0 0 0 4px rgba(255, 70, 85, 0.12);
+    transform: scale(1.25);
+}
+
+.timeline-node-wrapper:hover .dot-inner,
+.timeline-dot.active .dot-inner {
+    background-color: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+}
+
+/* ── Year below dot ── */
+.timeline-year {
+    position: absolute;
+    top: 72px;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.4rem;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.timeline-node-wrapper:hover .timeline-year,
+.timeline-year.active {
+    color: var(--accent-gold);
+    text-shadow: var(--glow-gold-sm);
+}
+
+/* ── Hover Card ── */
+.timeline-content-card {
+    position: absolute;
+    bottom: 90px;
+    width: 300px;
+    padding: 26px 26px 22px;
+    background: rgba(16, 12, 12, 0.94);
+    backdrop-filter: blur(22px) saturate(1.3);
+    -webkit-backdrop-filter: blur(22px) saturate(1.3);
+    border-radius: 4px;
+    border: 1px solid rgba(255, 70, 85, 0.38);
+    clip-path: polygon(0 0,
+            calc(100% - 16px) 0,
+            100% 16px,
+            100% 100%,
+            16px 100%,
+            0 calc(100% - 16px));
+    box-shadow:
+        var(--glow-red),
+        0 0 60px rgba(252, 232, 118, 0.06),
+        0 20px 50px rgba(0, 0, 0, 0.65),
+        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    pointer-events: none;
+    z-index: 20;
+    transform-origin: bottom center;
+}
+
+/* Top-left red bracket */
+.timeline-content-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 40px;
+    height: 2px;
+    background: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+}
+
+/* Gold corner decorators */
+.card-corner-h {
+    position: absolute;
+    bottom: 0;
+    right: 16px;
+    width: 36px;
+    height: 2px;
+    background: var(--accent-gold);
+    box-shadow: var(--glow-gold-sm);
+}
+
+.card-corner-v {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 2px;
+    height: 36px;
+    background: var(--accent-gold);
+    box-shadow: var(--glow-gold-sm);
+}
+
+/* Tail arrow pointing to dot */
+.card-tail {
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%) rotate(45deg);
+    width: 14px;
+    height: 14px;
+    background: rgba(16, 12, 12, 0.94);
+    border-right: 1px solid rgba(255, 70, 85, 0.38);
+    border-bottom: 1px solid rgba(255, 70, 85, 0.38);
+}
+
+/* ── Card Year Label — BIG & PROMINENT ── */
+.card-year-label {
+    font-family: var(--font-display);
+    font-size: 2.8rem;
+    /* Was 0.72rem — now huge and punchy */
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent-gold);
+    text-shadow: var(--glow-gold);
+    margin-bottom: 6px;
+    display: block;
+    line-height: 1;
+}
+
+.card-title {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-primary);
+    text-shadow: 0 0 20px rgba(255, 70, 85, 0.25);
+    margin-bottom: 12px;
+    line-height: 1.2;
+}
+
+.card-divider {
+    width: 40px;
+    height: 1px;
+    background: var(--accent-gold);
+    box-shadow: var(--glow-gold-sm);
+    margin-bottom: 12px;
+}
+
+.card-desc {
+    color: var(--text-secondary);
+    font-family: var(--font-body);
+    font-size: 0.88rem;
+    line-height: 1.65;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+    .section-title {
+        font-size: clamp(3rem, 12vw, 5rem);
+    }
+
+    .timeline-container {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 60px 0 60px 60px;
+    }
+
+    .timeline-line {
+        top: 40px;
+        bottom: 40px;
+        left: 88px;
+        width: 2px;
+        height: auto;
+        right: unset;
+        background: linear-gradient(180deg,
+                transparent,
+                rgba(255, 70, 85, 0.5) 10%,
+                rgba(252, 232, 118, 0.4) 50%,
+                rgba(255, 70, 85, 0.5) 90%,
+                transparent);
+        transform: none;
+        box-shadow: 0 0 14px rgba(255, 70, 85, 0.25);
+    }
+
+    .timeline-nodes {
+        flex-direction: column;
+        width: 100%;
+        gap: 100px;
+    }
+
+    .timeline-node-wrapper {
+        flex-direction: row;
+        padding: 0;
+        align-items: center;
+    }
+
+    .timeline-year {
+        position: relative;
+        top: auto;
+        left: 20px;
+        font-size: 1.2rem;
+    }
+
+    .timeline-content-card {
+        bottom: auto;
+        top: 50%;
+        left: 140px;
+        transform: translateY(-50%) !important;
+        width: 240px;
+    }
+
+    .card-year-label {
+        font-size: 2rem;
+    }
+
+    .timeline-content-card .card-tail {
+        bottom: auto;
+        left: -8px;
+        top: 50%;
+        transform: translateY(-50%) rotate(135deg);
+    }
+}

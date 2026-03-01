@@ -1,0 +1,197 @@
+/* ============================================
+   PRODUCT GRID SECTION — VALORANT TACTICAL THEME
+   Theme-toggle ready via CSS variables
+   ============================================ */
+
+/* ── Theme Tokens (dark default) ── */
+:root {
+    --grid-bg: transparent;
+    --grid-header-border: var(--accent-red);
+    --grid-title-color: var(--text-primary);
+    --grid-subtitle: var(--text-secondary);
+    --grid-divider: rgba(255, 70, 85, 0.18);
+}
+
+/* ── Light Theme Overrides ── */
+/* When you add the toggle, apply .light-theme to <html> or <body> */
+.light-theme {
+    --grid-bg: transparent;
+    --grid-header-border: var(--accent-red);
+    --grid-title-color: #111010;
+    --grid-subtitle: #555050;
+    --grid-divider: rgba(255, 70, 85, 0.2);
+}
+
+/* ── Section ── */
+.product-grid-section {
+    width: 100%;
+    padding: 100px 20px;
+    background-color: var(--grid-bg);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Subtle ambient glow behind the grid */
+.product-grid-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(255, 70, 85, 0.35) 30%,
+            rgba(252, 232, 118, 0.3) 50%,
+            rgba(255, 70, 85, 0.35) 70%,
+            transparent);
+    box-shadow: 0 0 16px rgba(255, 70, 85, 0.2);
+}
+
+/* Bottom separator line */
+.product-grid-section::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg,
+            transparent,
+            var(--grid-divider) 20%,
+            var(--grid-divider) 80%,
+            transparent);
+}
+
+/* ── Container ── */
+.product-grid-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+/* ── Section Header ── */
+.section-header-left {
+    margin-bottom: 52px;
+    padding-left: 22px;
+    position: relative;
+    display: inline-block;
+}
+
+/* Glowing left bar */
+.section-header-left::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(to bottom, var(--accent-red), rgba(252, 232, 118, 0.6));
+    box-shadow: var(--glow-red-sm);
+    border-radius: 0;
+}
+
+/* Top red tick mark */
+.section-header-left::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 16px;
+    height: 3px;
+    background: var(--accent-red);
+    box-shadow: var(--glow-red-sm);
+}
+
+/* ── Grid Title ── */
+.grid-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--grid-title-color);
+    line-height: 0.95;
+    position: relative;
+    text-shadow:
+        0 0 40px rgba(255, 70, 85, 0.2),
+        0 4px 24px rgba(0, 0, 0, 0.4);
+}
+
+/* Light theme: no text-shadow */
+.light-theme .grid-title {
+    text-shadow: none;
+}
+
+/* ── Grid Subtitle ── */
+.grid-subtitle {
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--grid-subtitle);
+    margin-top: 10px;
+    padding-left: 2px;
+    position: relative;
+}
+
+/* Gold dot before subtitle */
+.grid-subtitle::before {
+    content: '//';
+    color: var(--accent-gold);
+    text-shadow: var(--glow-gold-sm);
+    margin-right: 8px;
+    font-weight: 700;
+    letter-spacing: 0;
+}
+
+/* ── Grid Wrapper ── */
+.grid-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+    position: relative;
+}
+
+/* Faint grid lines behind cards for HUD feel */
+.grid-wrapper::before {
+    content: '';
+    position: absolute;
+    inset: -20px;
+    background-image:
+        linear-gradient(rgba(255, 70, 85, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 70, 85, 0.025) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.grid-wrapper>* {
+    position: relative;
+    z-index: 1;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+    .product-grid-section {
+        padding: 70px 16px;
+    }
+
+    .grid-wrapper {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 16px;
+    }
+
+    .section-header-left {
+        margin-bottom: 36px;
+    }
+}
+
+@media (max-width: 480px) {
+    .grid-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+}

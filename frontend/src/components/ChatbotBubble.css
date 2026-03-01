@@ -1,0 +1,92 @@
+.chatbot-bubble-container {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    z-index: 999;
+    cursor: pointer;
+}
+
+.chatbot-bubble {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: var(--bg-secondary);
+    border: 2px solid var(--accent-red);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5), inset 0 0 15px rgba(255, 70, 85, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: box-shadow 0.3s ease;
+}
+
+.chatbot-bubble:hover {
+    box-shadow: 0 10px 30px rgba(255, 70, 85, 0.4), inset 0 0 20px rgba(255, 70, 85, 0.4);
+}
+
+.chatbot-icon {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.5));
+}
+
+.chatbot-ping {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 14px;
+    height: 14px;
+    background-color: #10B981;
+    /* Green status indicator */
+    border: 2px solid var(--bg-secondary);
+    border-radius: 50%;
+    animation: ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+.chatbot-ping::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    width: 100%;
+    height: 100%;
+    background-color: inherit;
+    border-radius: 50%;
+    animation: ping-pulse 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+    opacity: 0.7;
+}
+
+@keyframes ping {
+
+    75%,
+    100% {
+        transform: scale(1.1);
+    }
+}
+
+@keyframes ping-pulse {
+
+    75%,
+    100% {
+        transform: scale(2.5);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .chatbot-bubble-container {
+        bottom: 20px;
+        right: 20px;
+    }
+
+    .chatbot-bubble {
+        width: 50px;
+        height: 50px;
+    }
+
+    .chatbot-icon {
+        width: 28px;
+        height: 28px;
+    }
+}

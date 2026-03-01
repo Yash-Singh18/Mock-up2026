@@ -1,0 +1,50 @@
+[
+    {
+        "requestID": "REQ-1772223015649",
+        "armsoryID": "ARM-1772219059202",
+        "username": "Yash testing",
+        "amount": 100000,
+        "status": "approved",
+        "date": "2026-02-27T20:10:15.649Z"
+    },
+    {
+        "requestID": "REQ-1772225420796",
+        "armsoryID": "ARM-1772219059202",
+        "username": "Yash testing",
+        "amount": 10000000,
+        "status": "approved",
+        "date": "2026-02-27T20:50:20.796Z"
+    },
+    {
+        "requestID": "REQ-1772270635777",
+        "armsoryID": "ARM-1772263894058",
+        "username": "Anirudh",
+        "amount": 10000000000000000,
+        "status": "approved",
+        "date": "2026-02-28T09:23:55.777Z"
+    },
+    {
+        "requestID": "REQ-1772272506373",
+        "armsoryID": "ARM-1772229693894",
+        "username": "Yash",
+        "amount": 10000,
+        "status": "approved",
+        "date": "2026-02-28T09:55:06.373Z"
+    },
+    {
+        "requestID": "REQ-1772341219193",
+        "armsoryID": "ARM-1772341141497",
+        "username": "Yash 2",
+        "amount": 1200,
+        "status": "declined",
+        "date": "2026-03-01T05:00:19.193Z"
+    },
+    {
+        "requestID": "REQ-1772342932959",
+        "armsoryID": "ARM-1772341621696",
+        "username": "mockup",
+        "amount": 10000000,
+        "status": "approved",
+        "date": "2026-03-01T05:28:52.959Z"
+    }
+]

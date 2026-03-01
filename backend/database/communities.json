@@ -1,0 +1,220 @@
+[
+    {
+        "communityId": "COM-GLOBAL-001",
+        "productId": "global",
+        "productName": "Global Community",
+        "description": "Open to all agents aged 18+",
+        "members": [
+            "ARM-1772229693894",
+            "ARM-1772219059202",
+            "ARM-1772263894058",
+            "ARM-1772263920138",
+            "ARM-1772341141497",
+            "ARM-1772341546436",
+            "ARM-1772341621696"
+        ],
+        "chats": [
+            {
+                "armsoryID": "ARM-1772229693894",
+                "message": "hi world",
+                "timestamp": "2026-02-28T07:11:14.913Z"
+            },
+            {
+                "armsoryID": "ARM-1772219059202",
+                "message": "hii",
+                "timestamp": "2026-02-28T07:11:39.919Z"
+            },
+            {
+                "armsoryID": "ARM-1772263920138",
+                "message": "hello",
+                "timestamp": "2026-02-28T07:45:44.614Z"
+            },
+            {
+                "armsoryID": "ARM-1772263894058",
+                "message": "hello",
+                "timestamp": "2026-02-28T08:45:24.013Z"
+            },
+            {
+                "armsoryID": "ARM-1772263894058",
+                "message": "mkc IETE ki 3 baar",
+                "timestamp": "2026-02-28T09:25:48.756Z"
+            },
+            {
+                "armsoryID": "ARM-1772263920138",
+                "message": "agreed",
+                "timestamp": "2026-02-28T09:25:56.067Z"
+            },
+            {
+                "armsoryID": "ARM-1772229693894",
+                "message": "acha",
+                "timestamp": "2026-02-28T09:55:53.495Z"
+            },
+            {
+                "armsoryID": "ARM-1772263920138",
+                "message": "Hello",
+                "timestamp": "2026-02-28T10:20:56.417Z"
+            },
+            {
+                "armsoryID": "ARM-1772263894058",
+                "message": "Hi",
+                "timestamp": "2026-02-28T10:21:05.278Z"
+            },
+            {
+                "armsoryID": "ARM-1772219059202",
+                "message": "Final deploy testing",
+                "timestamp": "2026-03-01T04:57:25.231Z"
+            },
+            {
+                "armsoryID": "ARM-1772229693894",
+                "message": "works fine ig",
+                "timestamp": "2026-03-01T04:57:55.135Z"
+            },
+            {
+                "armsoryID": "ARM-1772341621696",
+                "message": "hello",
+                "timestamp": "2026-03-01T05:29:40.829Z"
+            },
+            {
+                "armsoryID": "ARM-1772229693894",
+                "message": "kkk",
+                "timestamp": "2026-03-01T05:29:58.859Z"
+            }
+        ],
+        "mods": []
+    },
+    {
+        "communityId": "COM-1709078100001",
+        "productId": "game1002",
+        "productName": "Minecraft",
+        "members": [
+            "ARM-1772229693894",
+            "ARM-1772263894058"
+        ],
+        "chats": [],
+        "mods": []
+    },
+    {
+        "communityId": "COM-1709078100002",
+        "productId": "game1001",
+        "productName": "Minecraft",
+        "members": [
+            "ARM-1772229693894"
+        ],
+        "chats": [],
+        "mods": []
+    },
+    {
+        "communityId": "COM-1772229546461",
+        "productId": "game1000",
+        "productName": "GTA 5",
+        "members": [
+            "ARM-1772219059202",
+            "ARM-1772263894058"
+        ],
+        "chats": [],
+        "mods": [
+            "ARM-1772219059202",
+            "ARM-1772263894058"
+        ]
+    },
+    {
+        "communityId": "COM-1772256081000",
+        "productId": "g-001",
+        "productName": "Marvel’s Spider-Man 2",
+        "members": [
+            "ARM-1772229693894"
+        ],
+        "chats": [],
+        "mods": []
+    },
+    {
+        "communityId": "COM-1772256149281",
+        "productId": "g-002",
+        "productName": "Elden Ring",
+        "members": [],
+        "chats": [],
+        "mods": []
+    },
+    {
+        "communityId": "COM-1772256254163",
+        "productId": "g-003",
+        "productName": "God Of War",
+        "members": [
+            "ARM-1772229693894"
+        ],
+        "chats": [
+            {
+                "armsoryID": "ARM-1772229693894",
+                "message": "good comittee",
+                "timestamp": "2026-02-28T06:23:27.657Z"
+            }
+        ],
+        "mods": []
+    },
+    {
+        "communityId": "COM-1772256709175",
+        "productId": "g-004",
+        "productName": "God of War Ragnarök",
+        "members": [],
+        "chats": [],
+        "mods": []
+    },
+    {
+        "communityId": "COM-1772256827387",
+        "productId": "g-005",
+        "productName": "Bloodborne ",
+        "members": [],
+        "chats": [],
+        "mods": []
+    },
+    {
+        "communityId": "COM-1772257091256",
+        "productId": "g-005",
+        "productName": "Bloodborne",
+        "members": [],
+        "chats": [],
+        "mods": []
+    },
+    {
+        "communityId": "COM-1772257348614",
+        "productId": "g-006",
+        "productName": "Spider-Man: Miles Morales",
+        "members": [],
+        "chats": [],
+        "mods": []
+    },
+    {
+        "communityId": "COM-1772257569042",
+        "productId": "g-007",
+        "productName": "GTA V",
+        "members": [],
+        "chats": [],
+        "mods": []
+    },
+    {
+        "communityId": "COM-1772257706537",
+        "productId": "g-008",
+        "productName": "GTA IV ",
+        "members": [],
+        "chats": [],
+        "mods": []
+    },
+    {
+        "communityId": "COM-1772264386998",
+        "productId": "g-009",
+        "productName": "GTA VI",
+        "members": [],
+        "chats": [],
+        "mods": []
+    },
+    {
+        "communityId": "COM-1772266771955",
+        "productId": "g-010",
+        "productName": "Valorant",
+        "members": [
+            "ARM-1772263894058"
+        ],
+        "chats": [],
+        "mods": []
+    }
+]

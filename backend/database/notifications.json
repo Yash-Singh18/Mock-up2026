@@ -1,0 +1,82 @@
+[
+    {
+        "notificationId": "NOTIF-1772253357886-136",
+        "recipientArmsoryID": "ARM-1772219059202",
+        "type": "follow",
+        "fromArmsoryID": "ARM-1772229693894",
+        "fromUsername": "Yash",
+        "message": "Yash started following you",
+        "read": true,
+        "timestamp": "2026-02-28T04:35:57.886Z"
+    },
+    {
+        "notificationId": "NOTIF-1772253533706-919",
+        "recipientArmsoryID": "ARM-1772253188205",
+        "type": "follow",
+        "fromArmsoryID": "ARM-1772219059202",
+        "fromUsername": "Yash testing",
+        "message": "Yash testing started following you",
+        "read": true,
+        "timestamp": "2026-02-28T04:38:53.706Z"
+    },
+    {
+        "notificationId": "NOTIF-1772264762586-463",
+        "recipientArmsoryID": "ARM-1772219059202",
+        "type": "follow",
+        "fromArmsoryID": "ARM-1772263920138",
+        "fromUsername": "Aamogh",
+        "message": "Aamogh started following you",
+        "read": false,
+        "timestamp": "2026-02-28T07:46:02.586Z"
+    },
+    {
+        "notificationId": "NOTIF-1772265309345-264",
+        "recipientArmsoryID": "ARM-1772263920138",
+        "type": "follow",
+        "fromArmsoryID": "ARM-1772263894058",
+        "fromUsername": "Anirudh",
+        "message": "Anirudh started following you",
+        "read": false,
+        "timestamp": "2026-02-28T07:55:09.345Z"
+    },
+    {
+        "notificationId": "NOTIF-1772268349034-903",
+        "recipientArmsoryID": "ARM-1772263894058",
+        "type": "follow",
+        "fromArmsoryID": "ARM-1772263920138",
+        "fromUsername": "Aamogh",
+        "message": "Aamogh started following you",
+        "read": true,
+        "timestamp": "2026-02-28T08:45:49.034Z"
+    },
+    {
+        "notificationId": "NOTIF-1772274105907-660",
+        "recipientArmsoryID": "ARM-1772263920138",
+        "type": "follow",
+        "fromArmsoryID": "ARM-1772263894058",
+        "fromUsername": "Anirudh",
+        "message": "Anirudh started following you",
+        "read": false,
+        "timestamp": "2026-02-28T10:21:45.908Z"
+    },
+    {
+        "notificationId": "NOTIF-1772343035456-905",
+        "recipientArmsoryID": "ARM-1772229693894",
+        "type": "follow",
+        "fromArmsoryID": "ARM-1772341621696",
+        "fromUsername": "mockup",
+        "message": "mockup started following you",
+        "read": false,
+        "timestamp": "2026-03-01T05:30:35.456Z"
+    },
+    {
+        "notificationId": "NOTIF-1772343437732-28",
+        "recipientArmsoryID": "ARM-1772341621696",
+        "type": "follow",
+        "fromArmsoryID": "ARM-1772229693894",
+        "fromUsername": "Yash",
+        "message": "Yash started following you",
+        "read": true,
+        "timestamp": "2026-03-01T05:37:17.732Z"
+    }
+]

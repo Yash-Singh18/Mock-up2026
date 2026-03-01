@@ -1,0 +1,22 @@
+[
+    {
+        "requestId": "MODREQ-1772229595027",
+        "communityId": "COM-1772229546461",
+        "productId": "game1000",
+        "productName": "GTA 5",
+        "armsoryID": "ARM-1772219059202",
+        "username": "Yash testing",
+        "status": "approved",
+        "date": "2026-02-27T21:59:55.027Z"
+    },
+    {
+        "requestId": "MODREQ-1772263972368",
+        "communityId": "COM-1772229546461",
+        "productId": "game1000",
+        "productName": "GTA 5",
+        "armsoryID": "ARM-1772263894058",
+        "username": "Anirudh",
+        "status": "approved",
+        "date": "2026-02-28T07:32:52.368Z"
+    }
+]
