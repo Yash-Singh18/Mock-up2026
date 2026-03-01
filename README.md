@@ -30,11 +30,18 @@ Armsory is a full-stack PlayStation-inspired store with a Valorant-themed interf
 
 ### Installation
 
-**1. Clone the repository**
+**1. Get the repository**
+
+Option A — Clone via Git:
 ```bash
 git clone https://github.com/Yash-Singh18/Mock-up2026.git
-cd Mock-up2026/store
+cd Mock-up2026
 ```
+
+Option B — Download ZIP directly from GitHub:
+1. Go to [github.com/Yash-Singh18/Mock-up2026](https://github.com/Yash-Singh18/Mock-up2026)
+2. Click the green **Code** button → **Download ZIP**
+3. Extract the ZIP and open the folder in your terminal
 
 **2. Start the backend**
 ```bash
@@ -185,7 +192,7 @@ Accessible via `/admin`. Full system control:
 ## 🗂️ Project Structure
 
 ```
-store/
+/  (repo root)
 ├── frontend/                  # React + Vite frontend
 │   └── src/
 │       ├── pages/             # All page components (Home, Store, Cart, etc.)
@@ -201,7 +208,8 @@ store/
 │   ├── database/              # JSON flat-file database
 │   └── .env                   # Environment variables (chatbot API key)
 │
-└── reference/                 # UI mockups and reference documents
+├── reference/                 # UI mockups and reference documents
+└── README.md
 ```
 
 ### Database Files (`backend/database/`)
