@@ -1,341 +1,247 @@
-# Armsory
+<div align="center">
 
-Hackathon Winning Project – 🏆 First Place @ Mock-Up 2026 organized by GDG TSEC
+# 🎮 Armsory
 
-## 1. Introduction
+### A full-stack gaming ecosystem — store, community, ranked leaderboard, and more.
 
-This project is a full stack PlayStation store built with a Valorant inspired interface and interaction style. It was developed during a hackathon and awarded first place 🏆
+![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-Vanilla-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-The objective was to design a platform that combines e commerce functionality with community engagement, real time communication, gamification mechanics, anad administrative control. Instead of building a simple storefront, the system was designed as a small scale gaming ecosystem.
+🏆 **First Place** — Mock-Up 2026 Hackathon, organized by **GDG TSEC**
 
----
-
-## 2. Core Modules
-
-### 2.1 Home Page
-
-The home page is structured to highlight platform activity and product discovery.
-
-Key sections include:
-
-• Featured products based on highest sales
-
-• Newly added products
-
-• Recently added products
-
-• Structured footer navigation
-
-The layout prioritizes visibility of high performing and fresh content.
+</div>
 
 ---
 
-### 2.2 Store Page
+## 📖 Overview
 
-The store page is designed for structured product exploration.
-
-#### Filtering Capabilities
-
-Users can filter products by:
-
-• Category
-
-• Price range
-
-• Rating
-
-• Availability
-
-• Brand
-
-• Tags
-
-Filtering updates results dynamically for a smooth browsing experience.
-
-#### Sorting Options
-
-Users can sort products by:
-
-• Best selling
-
-• Newest
-
-• Price low to high
-
-• Price high to low
-
-• Highest rated
-
-#### Search
-
-Search functionality supports:
-
-• Product name search
-
-• Brand search
-
-• Tag based search
+Armsory is a full-stack PlayStation-inspired store with a Valorant-themed interface. Built end-to-end during a hackathon, it goes beyond a simple storefront — combining e-commerce, real-time community chat, a gamified leaderboard, and a complete admin control panel into one cohesive gaming ecosystem.
 
 ---
 
-### 2.3 Cart and Recommendation System
+## 🚀 Getting Started
 
-The cart allows users to:
+### Prerequisites
 
-• Add products
+- Node.js (v18+)
+- npm
 
-• Review selected items
+### Installation
 
-• Proceed to checkout
+**1. Clone the repository**
+```bash
+git clone https://github.com/Yash-Singh18/Mock-up2026.git
+cd Mock-up2026/store
+```
 
-Below the cart items, a contextual recommendation system suggests products based on:
+**2. Start the backend**
+```bash
+cd backend
+npm install
+node server.js
+# Runs on http://localhost:5000
+```
 
-• Same category
-
-• Same genre in case of games
-
-This introduces similarity based upselling logic.
-
----
-
-### 2.4 Checkout and Credit System
-
-The platform uses a credit based purchase model.
-
-During checkout:
-
-• User credits are deducted
-
-• An order is created
-
-• Delivery status is initialized
-
-Credit consistency is maintained between user balance and order state.
+**3. Start the frontend**
+```bash
+cd frontend
+npm install
+npm run dev
+# Runs on http://localhost:5173
+```
 
 ---
 
-### 2.5 Orders Page
+## ✨ Features
 
-The orders page displays:
+### 🏠 Home Page
+The landing page is built for instant product discovery.
 
-• Complete order history
-
-• Delivery status tracking
-
-• Functional cancel button
-
-On cancellation:
-
-• Credits are refunded immediately
-
-• Order state is updated accordingly
-
-This required implementing reliable refund logic and state synchronization.
+- **Featured Products** — curated selection based on highest sales
+- **New Arrivals** — recently added products highlighted separately
+- **Brand History** — animated timeline of the brand story
+- Smooth scroll-to-top on every page navigation
 
 ---
 
-### 2.6 Community System
+### 🛒 Store Page
+A fully functional product browsing experience.
 
-The platform includes a real time communication layer.
-
-It consists of:
-
-• A global chat accessible to all logged in users
-
-• Game specific communities automatically created when a new game is added
-
-Features include:
-
-• Near real time messaging
-
-• Authenticated participation
-
-• Moderation control
+| Feature | Details |
+|---|---|
+| **Search** | By product name, brand, or tags |
+| **Filter** | Category, price range, rating, availability, brand, tags |
+| **Sort** | Best selling, newest, price (low→high / high→low), highest rated |
+| **Themes** | Full dark & light mode support including dropdowns |
 
 ---
 
-### 2.7 Ranked System
+### 🛍️ Cart & Checkout
 
-The ranked module introduces gamification through popularity points.
-
-Each user has popularity points that determine leaderboard position.
-
-Users can:
-
-• Visit other profiles
-
-• Gift popularity points
-
-• Influence rankings dynamically
-
-Leaderboard updates occur in real time based on point changes.
+- Add / remove items, update quantities
+- **Smart Recommendations** shown below cart — suggests products by genre or category
+- **Credit-based checkout** — deducts from user balance, creates order, initializes delivery status
+- Digital orders are automatically marked as **delivered**
+- Physical and digital version toggle available in-cart for Game items
 
 ---
 
-### 2.8 Profile System
+### 📦 Orders Page
 
-Each user profile contains:
-
-• Profile picture via image link
-
-• Followers and following
-
-• Credit balance
-
-• Popularity points
-
-• Social media links
-
-• Profile editing section
-
-Access to profile, community, orders, and ranked sections requires authentication.
+- Full order history with delivery status tracking
+- **Cancel Order** button with instant credit refund
+- Separate display for digital vs physical delivery types
 
 ---
 
-## 3. Authentication
+### 💬 Community System
 
-Account creation uses a mock OTP flow designed for demonstration purposes.
-
-Features include:
-
-• OTP displayed during registration
-
-• Login required for interactive features
-
-• Route protection for restricted pages
-
-Protected sections include:
-
-• Profile
-
-• Community
-
-• Ranked
-
-• Orders
+- **Global Chat** — open to all authenticated users aged 18+
+- **Game Communities** — auto-created when a new Game product is added by admin
+- Near real-time messaging with authenticated participation
+- Moderator system — mods can remove members from communities
+- Clickable usernames link to public profiles
 
 ---
 
-## 4. Notification System
+### 🏆 Ranked Leaderboard
 
-The system notifies users when:
+- Users earn **Popularity Points (Pop Points)** via badge gifts
+- Dynamic leaderboard sorted by Pop Points
+- View any user's public profile directly from the leaderboard
+- Gift badges to other users using credits — each badge awards Pop Points to the recipient
 
-• New games are added
+**Badge Tiers:**
 
-• New followers are gained
-
-Notifications help maintain user engagement within the platform.
-
----
-
-## 5. Theme Support
-
-The platform supports both dark and light modes.
-
-• Dynamic theme toggle
-
-• Consistent UI across all pages
-
-• Persistent visual state
+| Badge | Credit Cost | Pop Points |
+|---|---|---|
+| ⚡ Spark | 50 | 5 |
+| 👻 Phantom | 150 | 15 |
+| 🏆 Legend | 200 | 20 |
+| ⚔️ Warlord | 300 | 30 |
+| 🔥 Apex | 500 | 50 |
 
 ---
 
-## 6. Credit Management
+### 👤 Profile & Social System
 
-Users can request credits from the admin.
-
-Admin capabilities include:
-
-• Approve credit requests
-
-• Reject credit requests
-
-This creates a controlled virtual economy inside the platform.
+- Profile picture (via image URL)
+- Editable bio, username, and social links (Instagram, Discord, Facebook)
+- **Followers / Following** system
+- **Dynamic Duo** — send a duo request to another user (costs 250 credits), accept/decline/cancel
+- Credits awarded for filling out social links
+- Public profile page visible to all users
 
 ---
 
-## 7. Admin Panel
+### 🔔 Notifications
 
-The admin dashboard provides full system level control.
-
-### 7.1 Product Management
-
-• Add new products
-
-• Manage inventory
-
-### 7.2 Credit Request Management
-
-• Approve requests
-
-• Reject requests
-
-### 7.3 Delivery Management
-
-• Update delivery status
-
-• Track order flow
-
-### 7.4 Moderator Management
-
-• Users can request moderator role
-
-• Admin grants or denies moderator access
-
-• Moderators can remove members from communities
-
-### 7.5 Subscription Management
-
-• Add subscription plans
-
-• Manage subscription visibility and access
+Users are notified when:
+- A new game product is added to the store
+- Another user follows them
 
 ---
 
-## 8. Technical Highlights
+### 🤖 AI Chatbot
 
-The project implements:
-
-• Real time communication using socket based architecture
-
-• Role based access control
-
-• Context aware recommendation logic
-
-• Dynamic filtering and sorting algorithms
-
-• Credit deduction and refund handling
-
-• Leaderboard recalculation in real time
-
-• Protected routes and authentication gating
+- Context-aware assistant powered by **LangChain** (Google Gemini backend)
+- Can browse the store, add items to cart, and place orders on your behalf
+- Visual cart confirmation pop-up after adding items
 
 ---
 
-9. Tech Stack
-Frontend
+### 🛡️ Admin Panel
 
-React with TypeScript and JavaScript (TSX and JSX)
-CSS for styling and theme management
+Accessible via `/admin`. Full system control:
 
-Backend
-Node.js
-Express.js
-Data Layer
+| Section | Capabilities |
+|---|---|
+| **Products** | Add new products, delete products (auto-creates community for Games) |
+| **Credit Requests** | Approve or reject user credit top-up requests |
+| **Delivery Management** | Update delivery status for physical orders |
+| **Moderator Requests** | Grant or deny moderator access to users |
+| **Subscriptions** | Add and manage subscription plans |
 
-File based persistence using structured JSON files
+---
 
-## 10. Achievement
+### 🔐 Authentication
 
-This project was built within hackathon constraints and awarded first place. It demonstrates:
+- Mock OTP registration flow (OTP displayed on-screen for demo)
+- Protected routes — Profile, Community, Ranked, and Orders all require login
+- Session persisted via `session.json` on the backend
 
-• Full stack development capability
+---
 
-• Real time systems implementation
+### 🌗 Theme Support
 
-• Logical state management
+- Full **dark / light mode** toggle
+- Theme persists via React Context
+- Consistent styling across all pages and components
 
-• Role based architecture design
+---
 
-• Product level thinking under time pressure
+## 🗂️ Project Structure
 
+```
+store/
+├── frontend/                  # React + Vite frontend
+│   └── src/
+│       ├── pages/             # All page components (Home, Store, Cart, etc.)
+│       ├── components/        # Reusable UI components (Navbar, Footer, ProductCard...)
+│       ├── context/           # React Context providers (Auth, Cart, Theme, Stock)
+│       └── App.jsx            # Root with routing
+│
+├── backend/                   # Node.js + Express backend
+│   ├── server.js              # Entry point, product/cart/subscription routes
+│   ├── controllers/           # Business logic (user, order, community, etc.)
+│   ├── routes/                # Route definitions
+│   ├── services/              # AI chatbot logic (LangChain / botLogic.js)
+│   ├── database/              # JSON flat-file database
+│   └── .env                   # Environment variables (chatbot API key)
+│
+└── reference/                 # UI mockups and reference documents
+```
+
+### Database Files (`backend/database/`)
+
+| File | Purpose |
+|---|---|
+| `products.json` | All store products |
+| `users.json` | Registered users |
+| `session.json` | Active logged-in session |
+| `orders.json` | Order history |
+| `carts.json` | Current cart state |
+| `communities.json` | Community members and chat messages |
+| `notifications.json` | User notifications |
+| `otps.json` | Pending OTP verifications |
+| `credit_requests.json` | User credit top-up requests |
+| `mod_requests.json` | Moderator role requests |
+| `subscriptions.json` | Subscription plans |
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|---|---|
+| **Frontend** | React 18, React Router v6, Vite 7 |
+| **Styling** | Vanilla CSS, Framer Motion, GSAP |
+| **Backend** | Node.js, Express 5 |
+| **AI / Chatbot** | LangChain, Google Gemini |
+| **Database** | JSON flat-file persistence |
+| **Icons** | Lucide React |
+
+---
+
+## 🏅 Achievement
+
+> Built entirely within hackathon time constraints and awarded **🥇 First Place** at Mock-Up 2026, organized by GDG TSEC.
+
+Demonstrates:
+- Full-stack development from scratch under pressure
+- Real-time communication systems
+- Gamification and role-based architecture
+- Context-aware AI integration
+- Product-level thinking and UX design
