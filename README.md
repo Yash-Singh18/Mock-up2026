@@ -160,7 +160,7 @@ Users are notified when:
 
 ### 🛡️ Admin Panel
 
-Accessible via `/admin`. Full system control:
+Accessible via [`http://localhost:5173/admin`](http://localhost:5173/admin) — there is no link to it in the UI, visit that URL directly. Full system control:
 
 | Section | Capabilities |
 |---|---|
