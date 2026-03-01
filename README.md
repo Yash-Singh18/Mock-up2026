@@ -2,12 +2,6 @@
 
 # 🎮 Armsory
 
-### A full-stack gaming ecosystem — store, community, ranked leaderboard, and more.
-
-![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-Vanilla-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 🏆 **First Place** — Mock-Up 2026 Hackathon, organized by **GDG TSEC**
 
@@ -156,6 +150,11 @@ Users are notified when:
 - Context-aware assistant powered by **LangChain** (Google Gemini backend)
 - Can browse the store, add items to cart, and place orders on your behalf
 - Visual cart confirmation pop-up after adding items
+
+> **⚠️ To run the chatbot**, you need your own API key from [openrouter.ai](https://openrouter.ai). Once you have it, paste it in `backend/.env`:
+> ```env
+> API_KEY_CHATBOT=your_openrouter_api_key_here
+> ```
 
 ---
 
