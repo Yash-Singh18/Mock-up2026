@@ -246,8 +246,6 @@ Full system control:
 | **Database** | JSON flat-file persistence |
 | **Icons** | Lucide React |
 
----
-
 ## 🏅 Achievement
 
 > Built entirely within hackathon time constraints and awarded **🥇 First Place** at Mock-Up 2026, organized by GDG TSEC.
